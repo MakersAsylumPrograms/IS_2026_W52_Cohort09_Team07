@@ -1,5 +1,5 @@
 # MAKER'S ASYLUM INNOVATION SCHOOL
-## Maker's Asylum Innovation School 2026 Week 52 Cohort 09 Team 07
+## 2026 Week 52 Cohort 09 Team 07
 ## Stewart Platform
 
 ### Problem Statement
@@ -10,7 +10,6 @@ How can we develop a low-cost, six-degree-of-freedom platform that maintains sta
 
 A rotary Stewart platform that uses 6 servo motors to control the platform, driven from a joystick controller. Different payloads can be attached on top, such as a maze or a model plane.
 
-Describe what are the contents of each folder - CODE, CAD, Electronics etc
 
 
 ## License
