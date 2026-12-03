@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="729" height="715" viewBox="460.0 -35.0 729.0 715.0"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="#000"/></marker></defs><rect x="460.0" y="-35.0" width="729.0" height="715.0" fill="#ffffff"/>
+<rect x="500.0" y="-15.0" width="230.0" height="205.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="480.0" y="400.0" width="120.0" height="60.0" rx="0.0" fill="#d80073" stroke="#A50040" stroke-width="1"/>
+<rect x="650.0" y="400.0" width="120.0" height="60.0" rx="0.0" fill="#0050ef" stroke="#001DBC" stroke-width="1"/>
+<rect x="880.0" y="310.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="880.0" y="400.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="880.0" y="500.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="880.0" y="600.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="880.0" y="200.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="880.0" y="100.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="630.0" y="310.0" width="120.0" height="60.0" rx="0.0" fill="#f0a30a" stroke="#BD7000" stroke-width="1"/>
+<rect x="1049.0" y="310.0" width="120.0" height="60.0" rx="0.0" fill="#008a00" stroke="#005700" stroke-width="1"/>
+<path d="M1000.0,340.0 L1109.0,340.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M770.0,430.0 L880.0,430.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M770.0,430.0 L880.0,630.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M770.0,430.0 L880.0,530.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M770.0,430.0 L880.0,130.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M770.0,430.0 L880.0,230.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M770.0,430.0 L880.0,340.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M690.0,370.0 L710.0,400.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M600.0,430.0 L650.0,430.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1000.0,630.0 L1100.0,370.8" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1000.0,530.0 L1070.0,370.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1000.0,430.0 L1049.0,370.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1030.0,340.0 L1049.0,340.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1000.0,230.0 L1049.0,310.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1000.0,130.0 L1100.5,309.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<text x="615.0" y="-31.3" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">• 1 × ESP32 Dev module</text>
+<text x="615.0" y="-16.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="615.0" y="-2.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">• 6 × MG996R servo motors</text>
+<text x="615.0" y="11.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="615.0" y="26.3" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">• 1 × KY-023 joystick</text>
+<text x="615.0" y="40.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="615.0" y="55.1" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">• 1 × Reset push button</text>
+<text x="615.0" y="69.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">(optional)</text>
+<text x="615.0" y="83.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="615.0" y="98.3" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">• 1 × External servo power supply</text>
+<text x="615.0" y="112.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="615.0" y="127.1" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">• 1 × Power distribution board</text>
+<text x="615.0" y="141.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="615.0" y="155.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">• Jumper wires</text>
+<text x="615.0" y="170.3" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="615.0" y="184.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">• 1 × Power switch</text>
+<text x="615.0" y="199.1" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="615.0" y="213.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">• IMU sensor</text>
+<text x="540.0" y="426.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">ControllerYou</text>
+<text x="540.0" y="440.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">move the Stick</text>
+<text x="710.0" y="412.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">ESP32 Dev module</text>
+<text x="710.0" y="426.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">Turns the stick</text>
+<text x="710.0" y="440.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">into 6 servo</text>
+<text x="710.0" y="455.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">angles</text>
+<text x="940.0" y="329.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">#3 Rotary servo</text>
+<text x="940.0" y="343.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Arms turn and</text>
+<text x="940.0" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">push the rods</text>
+<text x="940.0" y="419.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">#4 Rotary servo</text>
+<text x="940.0" y="433.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Arms turn and</text>
+<text x="940.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">push the rods</text>
+<text x="940.0" y="519.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">#5 Rotary servo</text>
+<text x="940.0" y="533.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Arms turn and</text>
+<text x="940.0" y="548.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">push the rods</text>
+<text x="940.0" y="619.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">#6 Rotary servo</text>
+<text x="940.0" y="633.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Arms turn and</text>
+<text x="940.0" y="648.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">push the rods</text>
+<text x="940.0" y="219.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">#2 Rotary servo</text>
+<text x="940.0" y="233.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Arms turn and</text>
+<text x="940.0" y="248.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">push the rods</text>
+<text x="940.0" y="119.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">#1 Rotary servo</text>
+<text x="940.0" y="133.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Arms turn and</text>
+<text x="940.0" y="148.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">push the rods</text>
+<text x="690.0" y="343.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Power supply</text>
+<text x="1109.0" y="343.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">Plane/Table</text>
+</svg>

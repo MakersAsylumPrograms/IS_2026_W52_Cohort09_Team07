@@ -1,8 +1,15 @@
 # MAKER'S ASYLUM INNOVATION SCHOOL
-## YY COHORT
-## NAME OF PROJECT
+## Maker's Asylum Innovation School 2026 Week 52 Cohort 09 Team 07
+## Stewart Platform
 
-Describe the project.
+### Problem Statement
+
+How can we develop a low-cost, six-degree-of-freedom platform that maintains stability during movement while supporting multiple engineering applications?
+
+### Project Description (How It Works)
+
+A rotary Stewart platform that uses 6 servo motors to control the platform, driven from a joystick controller. Different payloads can be attached on top, such as a maze or a model plane.
+
 Describe what are the contents of each folder - CODE, CAD, Electronics etc
 
 
@@ -25,8 +32,9 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 
 ## 📬 Contact/Team
 
-> _List team members and contact emails or GitHub profiles._
-[@anool](https://github.com/Anool)
-> 
->
-> ---
+* [Maker's Asylum](https://github.com/MakersAsylumIndia)
+* [Anool](https://github.com/Anool)
+* [Ayan Prakash](https://github.com/Ayanprakash35)
+* [Guri Sagar](https://github.com/GrowlGlabs)
+* [Ishaan Mathur](https://github.com/bloodshed1064)
+* [Vivaan Khatri](https://github.com/VivaanKhatri)
