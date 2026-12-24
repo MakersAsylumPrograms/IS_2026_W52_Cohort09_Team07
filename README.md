@@ -10,7 +10,7 @@ How can we develop a low-cost, six-degree-of-freedom platform that maintains sta
 
 A rotary Stewart platform that uses 6 servo motors to control the platform, driven from a joystick controller. Different payloads can be attached on top, such as a maze or a model plane.
 
-<img src="CAD/Ayan/Ayan_model.png" width="480" alt="3D model of the platform with the model plane on top">
+<img src="CAD/Ayan_model.png" width="480" alt="3D model of the platform with the model plane on top">
 
 ### Progress
 
@@ -20,7 +20,15 @@ Next we will solder the circuit onto a zero PCB, print all the parts and put eve
 
 <img src="Photos_Videos/Images/Ayan_02_numbering_the_servos.jpg" height="260" alt="Numbering the servos"> <img src="Photos_Videos/Images/Ayan_08_joystick_and_esp32.jpg" height="260" alt="Joystick and ESP32 wired up"> <img src="Photos_Videos/Images/Ayan_11_new_wiring_in_a_box.jpg" height="260" alt="The current wiring in a box">
 
-[Build journey](Photos_Videos/README.md) | [3D model](CAD/Ayan/Ayan_README.md) | [CAD versions](CAD/Ayan/Ayan_README.md#how-the-cad-changed) | [Code](Code/Ayan/Ayan_README.md) | [Wiring](Electronics/Ayan/Ayan_wiring_notes.md) | [Wiring versions](Electronics/Ayan/Ayan_wiring_notes.md#how-the-wiring-changed) | [Design notes](Documentation/Ayan/Ayan_design_notes.md)
+### Find things
+
+| Open this | To see |
+|---|---|
+| [Photos_Videos](Photos_Videos) | Our build journey |
+| [CAD](CAD) | The 3D model, print files and older versions |
+| [Code](Code) | The main code and the servo tests |
+| [Electronics](Electronics) | The wiring and older versions |
+| [Documentation](Documentation) | Parts list and design notes |
 
 
 

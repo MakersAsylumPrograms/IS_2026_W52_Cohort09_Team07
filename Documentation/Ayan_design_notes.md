@@ -6,7 +6,7 @@ By Ayan, Team 07. The geometry, maths and tests behind the code.
 
 The ESP32 reads one joystick and moves 6 servos. Each servo turns a 25 mm crank. Each crank pushes a 150 mm rod. The 6 rods tilt the top plate. The code turns a wanted tilt into 6 servo angles. This is called inverse kinematics.
 
-The pins and wiring are in `Electronics/Ayan/Ayan_wiring_notes.md`.
+The pins and wiring are in `Electronics/README.md`.
 
 ## 2. Geometry
 

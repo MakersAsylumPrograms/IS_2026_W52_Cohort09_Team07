@@ -1,5 +1,3 @@
-This folder will contain all of your project prototype,failures or team progress files.
-
 # Build journey
 
 Photos added by Ayan.
@@ -46,4 +44,4 @@ Our mentor suggested leaving out the screw block for now. The DC jack now feeds 
 2. Print all the parts.
 3. Put everything inside the printed base.
 
-See also how the [CAD](../CAD/Ayan/Ayan_README.md#how-the-cad-changed) and the [wiring](../Electronics/Ayan/Ayan_wiring_notes.md#how-the-wiring-changed) changed.
+See also how the [CAD](../CAD/README.md#how-the-cad-changed) and the [wiring](../Electronics/README.md#how-the-wiring-changed) changed.
