@@ -22,3 +22,31 @@ The LRS-50-5 power supply sits in a closed box under the base. A wall keeps 230 
 **A mentor must wire and check the 230 V side.** Measure the mains inlet and the supply before printing this part.
 
 Nothing here has been printed yet. The fit has only been checked on the computer.
+
+## How the CAD changed
+
+The older full models are in `Iterations`. They open in Shapr3D.
+
+### Version 1: flat base
+
+![Version 1](Iterations/Ayan_v1_layout.png)
+
+A flat 280 mm base with six servo brackets and a box in the middle. The base was too big for a 256 mm printer bed.
+
+### Version 2: round base
+
+<img src="Iterations/Ayan_v2_model.png" width="480" alt="Version 2">
+
+A 200 mm round base with the electronics inside. Three brackets hold two servos each. The 5 V adapter sat outside.
+
+### Version 3: power bay
+
+<img src="Iterations/Ayan_v3_model.png" width="480" alt="Version 3">
+
+We added a closed box under the base for the LRS-50-5 power supply.
+
+### Version 4: new plane
+
+<img src="Ayan_model.png" width="480" alt="Version 4">
+
+The current version. The plane now has a cabin, windows and curved wings.

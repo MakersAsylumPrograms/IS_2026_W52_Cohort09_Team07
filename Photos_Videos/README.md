@@ -42,4 +42,8 @@ Our mentor suggested leaving out the screw block for now. The DC jack now feeds 
 
 ## Next
 
-Get each servo moving on its own. Then print the parts and build the platform.
+1. Solder the circuit onto a zero PCB.
+2. Print all the parts.
+3. Put everything inside the printed base.
+
+See also how the [CAD](../CAD/Ayan/Ayan_README.md#how-the-cad-changed) and the [wiring](../Electronics/Ayan/Ayan_wiring_notes.md#how-the-wiring-changed) changed.

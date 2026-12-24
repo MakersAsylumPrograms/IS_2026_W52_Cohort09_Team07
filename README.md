@@ -16,9 +16,11 @@ A rotary Stewart platform that uses 6 servo motors to control the platform, driv
 
 The parts are wired on a breadboard and the joystick works. We are testing the servos now. The 3D model is done and nothing is printed yet.
 
+Next we will solder the circuit onto a zero PCB, print all the parts and put everything inside the printed base.
+
 <img src="Photos_Videos/Images/Ayan_02_numbering_the_servos.jpg" height="260" alt="Numbering the servos"> <img src="Photos_Videos/Images/Ayan_08_joystick_and_esp32.jpg" height="260" alt="Joystick and ESP32 wired up"> <img src="Photos_Videos/Images/Ayan_11_new_wiring_in_a_box.jpg" height="260" alt="The current wiring in a box">
 
-[Build journey](Photos_Videos/README.md) | [3D model](CAD/Ayan/Ayan_README.md) | [Code](Code/Ayan/Ayan_README.md) | [Wiring](Electronics/Ayan/Ayan_wiring_notes.md) | [Design notes](Documentation/Ayan/Ayan_design_notes.md)
+[Build journey](Photos_Videos/README.md) | [3D model](CAD/Ayan/Ayan_README.md) | [CAD versions](CAD/Ayan/Ayan_README.md#how-the-cad-changed) | [Code](Code/Ayan/Ayan_README.md) | [Wiring](Electronics/Ayan/Ayan_wiring_notes.md) | [Wiring versions](Electronics/Ayan/Ayan_wiring_notes.md#how-the-wiring-changed) | [Design notes](Documentation/Ayan/Ayan_design_notes.md)
 
 
 
