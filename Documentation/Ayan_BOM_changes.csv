@@ -1,19 +1,24 @@
 Item,Change,Quantity,Link,Why
 ESP32 30 pin GPIO expansion board,Not used,0,,Jumpers go straight to the ESP32 pins
-Mean Well LRS-50-5,Keep,1,,"Powers the final build. Sits in the closed power bay under the base"
-"IEC C14 mains inlet with fuse holder and switch, snap fit",Add,1,https://probots.co.in/iec-c14-3-pin-ac-power-socket-fuse-switch-snap-fit.html,Mains input for the power bay. A mentor must wire it
-"Fuse, 5 x 20 mm, 2 A slow blow, 250 V",Add,2,,"For the inlet, plus a spare. A mentor confirms the size"
-PETG filament,Add,1,,About 350 g for the power bay and its lid
-KCD1 rocker switch,Not used,0,,The mains inlet has its own switch
-3 pin power cord,Keep,1,,Plugs into the mains inlet
+Mean Well LRS-50-5,Keep,1,,Powers the servos. Sits in the bottom box
+"IEC C14 mains inlet with fuse holder and switch, snap fit",Not used,0,,Day 2: the 3 pin cord goes straight into the box through a cable gland
+"Fuse, 5 x 20 mm, 2 A slow blow, 250 V",Not used,0,,Day 2: it was for the mains inlet. Ask a mentor which fuse the plug needs
+PETG filament,Add,1,,"For the bottom box, mains cover and clamp"
+KCD1 rocker switch,Not used,0,,The wall plug switches it off
+3 pin power cord,Keep,1,,Goes through a cable gland to the power supply. A mentor must wire it
 PBS-11B push button,Not used,0,,The joystick button does this job
-ProMax PTB-1508 / TB-1508L,Keep,1,https://probots.co.in/promax-ptb-1508-terminal-strip-barrier-block-with-transparent-cover.html,8 ways. Splits 5 V and GND to the servos
+ProMax PTB-1508 / TB-1508L,Not used,0,,Day 2: the circuit board shares 5 V and ground
 Sealed 5 V 6 A adapter,Add,1,https://www.electronicscomp.com/5v-6a-dc-power-supply-adapter,Table tests only
 "DC jack to match the adapter, 5 A or more",Add,1,,Table tests only
 830 point breadboard,Add,1,https://robu.in/product/mb102-830-points-solderless-prototype-pcb-breadboard-high-quality/,Table tests
 "Male to male jumper wires, pack of 40",Add,1,https://probots.co.in/male-to-male-jumper-wires-40-pcs-20-cm.html,Table tests
 "Capacitor 1000 uF 10 V, pack of 2",Fewer,1,https://www.electronicscomp.com/1000uf-10v-electrolytic-capacitor,2 capacitors are enough
 Female to female jumper wires,Add,1,,Joystick and tilt sensor in the final build
-"M3 x 10 bolt and nut set, pack of 10",3 to 5 packs,5,https://www.electronicscomp.com/m3-x-10mm-chhd-bolt-and-nut-set-10-pieces-pack,The design uses 48
-M3 ball link rod,"Keep, cut shorter",6,,150 mm between ball centres
+"M3 x 10 bolt and nut set, pack of 10",4 packs,4,https://www.electronicscomp.com/m3-x-10mm-chhd-bolt-and-nut-set-10-pieces-pack,"The design uses 35 screws and 24 nuts, with the plane"
+M3 ball link rod,Check the count,12 ball joints,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,6 rods need 2 ball joints each. The shop page lists only 1 in a pack. Cut the rods to 150 mm between balls
 Printed parts D-01 to D-12,New list,,,"See Ayan_design_notes.md, section 9"
+Double sided perfboard 5 x 7 cm,Changed,1,,Day 2: we used a 9 x 15 cm board
+Clear acrylic sheet,Add,1,,Day 2: the hexagon plate is cut from it
+M3 x 16 bolt set,Not used,0,,Day 2: the ball joints have their own screw
+"M3 wide washer, 12 mm",Add,2,,Holds the edges of the circuit board
+Cable gland,Add,1,,Holds the power cord where it enters the box

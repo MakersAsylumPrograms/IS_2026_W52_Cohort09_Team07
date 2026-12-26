@@ -1,5 +1,5 @@
 // Moves each servo one at a time, S1 to S6, then repeats.
-// By Ayan, Team 07. No typing or joystick needed.
+// No typing or joystick needed. Team 07
 
 #include <ESP32Servo.h>
 

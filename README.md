@@ -10,27 +10,55 @@ How can we develop a low-cost, six-degree-of-freedom platform that maintains sta
 
 A rotary Stewart platform that uses 6 servo motors to control the platform, driven from a joystick controller. Different payloads can be attached on top, such as a maze or a model plane.
 
-<img src="CAD/Ayan_model.png" width="480" alt="3D model of the platform with the model plane on top">
+<img src="CAD/Ayan_model.png" width="480" alt="3D model of the platform and its joystick box">
 
-### Progress
+## Our story
 
-The parts are wired on a breadboard and the joystick works. We are testing the servos now. The 3D model is done and nothing is printed yet.
+### Day 1: Make it work on a table
 
-Next we will solder the circuit onto a zero PCB, print all the parts and put everything inside the printed base.
+We started with a pile of parts and one question. Can a joystick move six servos?
 
-<img src="Photos_Videos/Images/Ayan_02_numbering_the_servos.jpg" height="260" alt="Numbering the servos"> <img src="Photos_Videos/Images/Ayan_08_joystick_and_esp32.jpg" height="260" alt="Joystick and ESP32 wired up"> <img src="Photos_Videos/Images/Ayan_11_new_wiring_in_a_box.jpg" height="260" alt="The current wiring in a box">
+We numbered the servos, wired everything on a breadboard and got the joystick readings on the laptop. Then the servos started moving on their own, or did not move at all. We traced the wires, found missing links in the screw block, and moved the 5 V power onto the breadboard instead.
 
-### Find things
+By the end of the day we had working joystick readings, a messy box of wires and a full 3D model. Nothing was printed yet.
 
-| Open this | To see |
+<img src="Photos_Videos/Images/Ayan_02_numbering_the_servos.jpg" height="260" alt="Numbering the servos"> <img src="Photos_Videos/Images/Ayan_08_joystick_and_esp32.jpg" height="260" alt="Joystick and ESP32 wired up"> <img src="Photos_Videos/Images/Ayan_11_new_wiring_in_a_box.jpg" height="260" alt="The wiring in a box at the end of day 1">
+
+### Day 2: Turn it into a real machine
+
+Day 2 was about getting off the breadboard and off the screen.
+
+**The body came together.** We cut the hexagon plate from clear acrylic, printed the three servo brackets, and bolted two servos to each one. For the first time it looked like a Stewart platform.
+
+**Then the real parts disagreed with the model.** The servo horn did not fit the crank we had designed. We took a photo of the horn next to the crank, measured it from the photo, and drew the crank again. Later we found that our ball joints have their own short screw, not a hole for a bolt. That changed the crank and the round plate too.
+
+**The wiring became one board.** We soldered the ESP32 pins, six servo plugs, the joystick plug and the sensor plug onto a zero PCB. Every ground has its own wire to one shared ground line.
+
+<img src="Photos_Videos/Images/Ayan_14_servos_on_the_acrylic_plate.jpg" height="300" alt="Six servos on the acrylic hexagon plate"> <img src="Photos_Videos/Images/Ayan_16_cranks_and_ball_joints.jpg" height="300" alt="Two cranks with red ball joints"> <img src="Photos_Videos/Images/Ayan_18_solder_side.jpg" height="300" alt="The soldered side of the board">
+
+**[Read the full story, with every photo](Photos_Videos/README.md)**
+
+## Where we are now
+
+| Part | Status |
 |---|---|
-| [Photos_Videos](Photos_Videos) | Our build journey |
-| [CAD](CAD) | The 3D model, print files and older versions |
-| [Code](Code) | The main code and the servo tests |
-| [Electronics](Electronics) | The wiring and older versions |
-| [Documentation](Documentation) | Parts list and design notes |
+| Hexagon plate | Cut from acrylic |
+| Servo brackets | Printed, with all six servos bolted on |
+| Cranks | Printed, with ball joints on the ends |
+| Circuit board | Soldered. We still have to test it with a multimeter |
+| Rods and round plate | Next |
+| Bottom box and joystick box | Next |
+| First full movement | Not done yet |
 
+## Find things
 
+| I want to see | Open this |
+|---|---|
+| The full build story and photos | [Photos_Videos](Photos_Videos) |
+| The 3D model, print files and laser file | [CAD](CAD) |
+| The wiring and how we soldered it | [Electronics](Electronics) |
+| The code | [Code](Code) |
+| How to put it together, the parts list and the maths | [Documentation](Documentation) |
 
 ## License
 

@@ -1,6 +1,6 @@
 /*
   Rotary Stewart platform, day 1 firmware
-  Ayan, Team 07, Maker's Asylum Innovation School 2026
+  Team 07, Maker's Asylum Innovation School 2026
   License: MIT
 
   Board:    ESP32 Dev Module (30 pin ESP32 WROOM 32)

@@ -1,6 +1,6 @@
 # Design notes
 
-By Ayan, Team 07. The geometry, maths and tests behind the code.
+The geometry, maths and tests behind the code.
 
 ## 1. How it works
 
@@ -10,34 +10,35 @@ The pins and wiring are in `Electronics/README.md`.
 
 ## 2. Geometry
 
-All sizes are in mm. X points right, Y points to the back, Z points up. The origin is under the centre of the platform. Front is minus Y.
+All sizes are in mm. X points right, Y points to the back, Z points up. The origin is at the centre of the platform, at the height of the servo shafts. Front is minus Y.
 
-These come from the current CAD model. Put them all at the top of the code as constants, because they may change a little.
+These come from the current CAD model, version 5 from day 2. Heights are measured from the servo shafts.
 
 | Constant | Value |
 |---|---|
 | Crank length R, shaft to ball | 25 |
 | Rod length L, ball to ball | 150 |
-| Servo shaft height | 79 |
 | Shaft offset from the middle of its pair | 19.5 |
-| Distance from the centre to the crank ball plane | 86.5 |
-| Platform joint height at home, H0 | 224.6 |
+| Distance from the centre to the crank ball plane | 88.5 |
+| Platform joints above the shafts at home, H0 | 145.1 |
 | Platform joint circle radius | 68 |
 
 `B` is the servo shaft, taken in the plane of the ball joint. `e` is the flat direction the crank points at 0 degrees. `P` is the joint on the top plate, measured from the plate centre.
 
 | Servo | B (x, y, z) | e (x, y) | P (x, y, z) |
 |---|---|---|---|
-| S1 front left | -19.50, -86.50, 79 | -1.000, 0.000 | -45.50, -50.53, 0 |
-| S2 front right | 19.50, -86.50, 79 | 1.000, 0.000 | 45.50, -50.53, 0 |
-| S3 right | 84.66, 26.36, 79 | 0.500, -0.866 | 66.51, -14.14, 0 |
-| S4 back right | 65.16, 60.14, 79 | -0.500, 0.866 | 21.01, 64.67, 0 |
-| S5 back left | -65.16, 60.14, 79 | 0.500, 0.866 | -21.01, 64.67, 0 |
-| S6 left | -84.66, 26.36, 79 | -0.500, -0.866 | -66.51, -14.14, 0 |
+| S1 front left | -19.50, -88.50, 0 | -1.000, 0.000 | -45.50, -50.53, 0 |
+| S2 front right | 19.50, -88.50, 0 | 1.000, 0.000 | 45.50, -50.53, 0 |
+| S3 right | 86.39, 27.36, 0 | 0.500, -0.866 | 66.51, -14.14, 0 |
+| S4 back right | 66.89, 61.14, 0 | -0.500, 0.866 | 21.01, 64.67, 0 |
+| S5 back left | -66.89, 61.14, 0 | 0.500, 0.866 | -21.01, 64.67, 0 |
+| S6 left | -86.39, 27.36, 0 | -0.500, -0.866 | -66.51, -14.14, 0 |
 
 Crank angle 0 is flat. A positive angle means the ball end goes up. This is the same for all 6 servos.
 
-The power bay lifts the whole machine by 55 mm. Add 55 to a height to get it above the table. The maths does not change.
+The short ball screws move the balls a few mm in or out. In our check, 4 mm changed the tilt by less than 1 degree, so the code keeps these numbers.
+
+The day 1 code has the older sizes, 86.5 and 145.6. The difference in crank angle is very small.
 
 ## 3. The maths
 
@@ -64,13 +65,13 @@ Check the function against these before it moves any servo. Angles are in degree
 
 | Pose | S1 | S2 | S3 | S4 | S5 | S6 |
 |---|---|---|---|---|---|---|
-| Home, all zero | -0.05 | -0.05 | -0.05 | -0.05 | -0.05 | -0.05 |
-| z = +10 | 23.60 | 23.60 | 23.60 | 23.60 | 23.60 | 23.60 |
-| z = -10 | -23.56 | -23.56 | -23.56 | -23.56 | -23.56 | -23.56 |
-| roll = 10 | -20.09 | -20.09 | -5.75 | 27.02 | 27.02 | -5.75 |
-| pitch = 10 | 18.39 | -18.46 | -26.92 | -8.27 | 8.51 | 28.13 |
-| yaw = 10 | -3.12 | 6.18 | -3.12 | 6.18 | -3.12 | 6.18 |
-| x = 10 | 0.58 | 0.90 | -4.06 | -4.22 | 5.79 | 5.61 |
+| Home, all zero | -0.03 | -0.03 | -0.03 | -0.03 | -0.03 | -0.03 |
+| z = +10 | 23.62 | 23.62 | 23.62 | 23.62 | 23.62 | 23.62 |
+| z = -10 | -23.54 | -23.54 | -23.54 | -23.54 | -23.54 | -23.54 |
+| roll = 10 | -20.04 | -20.04 | -5.73 | 27.06 | 27.06 | -5.73 |
+| pitch = 10 | 18.41 | -18.44 | -26.87 | -8.24 | 8.54 | 28.18 |
+| yaw = 10 | -3.34 | 6.51 | -3.34 | 6.51 | -3.34 | 6.51 |
+| x = 10 | 0.60 | 0.92 | -4.32 | -4.49 | 6.12 | 5.93 |
 
 ## 4. From crank angle to servo pulse
 
@@ -141,20 +142,22 @@ Sizes are in mm.
 
 | Part | Print | Size (x, y, z) | Job |
 |---|---|---|---|
-| D-01 Base drum | 1 | 200 x 200 x 37 | Holds the terminal block, servo board and ESP32 |
-| D-02 Deck | 1 | 200 x 200 x 4 | Closes the base and carries the servos. S1 to S6 are marked on it |
-| D-03 Servo pair bracket | 3 | 124 x 31.5 x 49 | Each holds two servos |
-| D-04 Crank arm | 6 | 41.5 x 21 x 9.5 | 25 mm from shaft to ball |
-| D-05 Top platform | 1 | 150 x 150 x 18.5 | The moving plate |
+| D-01 Bottom box | 1 | 221.7 x 192 x 50 | Holds the power supply and circuit board. PETG. Must grow to fit our bigger board |
+| D-02 Hexagon plate | 1 | 221.7 x 192 x 4 | Carries the servos. Ours is cut from acrylic |
+| D-03 Servo bracket | 3 | 124 x 31.5 x 49 | Each holds two servos |
+| D-04 Crank, version 2 | 6 | 43 x 21 x 11.5 | 25 mm from shaft to ball |
+| D-04 Crank, version 3 | 6 | 43 x 21 x 11 | Backup for the short ball screw |
+| D-05 Round plate | 1 | 150 x 150 x 18.5 | The moving plate |
 | D-06 Plane mount | 1 | 131.3 x 112 x 45 | Holds the plane |
 | D-07 Maze tray | 1 | 131.3 x 116 x 15.2 | Holds the maze and ball |
 | D-08a Plane body | 1 | 148 x 62 x 41 | Model plane |
-| D-08b Plane wing | 1 | 172 x 36 x 6.8 | Model plane |
+| D-08b Plane wing | 1 | 172 x 36.3 x 6.8 | Model plane |
 | D-08c Propeller | 1 | 48 x 15.6 x 6.5 | Model plane |
-| D-09a Controller body | 1 | 88 x 60 x 26 | Holds the joystick |
-| D-09b Controller lid | 1 | 88 x 60 x 5 | Closes the controller |
-| D-10 Foot | 4 | 26 x 26 x 8.8 | Stops sliding. TPU, or PLA with grippy tape |
-| D-11 Power bay | 1 | 200 x 200 x 55 | Holds the power supply. PETG |
-| D-12 Power bay lid | 1 | 192.6 x 192.6 x 12.5 | Closes the 230 V box. PETG |
+| D-09a Joystick box | 1 | 88 x 60 x 26 | Holds the joystick |
+| D-09b Joystick box lid | 1 | 88 x 60 x 5 | Closes the joystick box |
+| D-10 Foot | 4 | 26 x 26 x 8.8 | Stops sliding. TPU |
+| D-11 Mains cover | 1 | 64.7 x 65.5 x 8.5 | Goes over the 230 V screws. PETG |
+| D-12 Supply clamp | 1 | 20 x 12 x 3 | Holds the power supply down. PETG |
+| L-01 Labels | 1 set | 107 x 44 x 1.8 | Glue on |
 
-Total is about 632 g of PLA, 352 g of PETG and 11 g of TPU, plus supports. Every part fits a 256 mm bed.
+Every part fits a 256 mm bed.

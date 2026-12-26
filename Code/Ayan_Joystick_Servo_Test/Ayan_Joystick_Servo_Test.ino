@@ -1,4 +1,4 @@
-// Joystick and servo test, by Ayan, Team 07
+// Joystick and servo test, Team 07
 // Move the stick left and right to turn one servo.
 // Press the stick to go to the next servo: S1, S2 ... S6, then S1 again.
 // Only one servo is on at a time.

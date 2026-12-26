@@ -1,10 +1,12 @@
 # Wiring
 
-By Ayan. The team flow and hardware diagrams are in `Diagrams`.
+The team flow and hardware diagrams are in `Diagrams`.
 
-`Ayan_breadboard_power.png` shows the wiring on our table now. The older plans are at the bottom of this page.
+On day 2 the circuit moved from a breadboard to one soldered zero PCB.
 
-![Current wiring](Ayan_breadboard_power.png)
+<img src="../Photos_Videos/Images/Ayan_17_board_front.jpg" height="380" alt="Front of our board"> <img src="../Photos_Videos/Images/Ayan_18_solder_side.jpg" height="380" alt="Back of our board">
+
+## What connects to what
 
 | Part | Pin | ESP32 |
 |---|---|---|
@@ -15,17 +17,38 @@ By Ayan. The team flow and hardware diagrams are in `Diagrams`.
 | Tilt sensor | VCC | 3V3 |
 | Joystick and tilt sensor | GND | GND |
 
+Each servo plug has three pins. Ground is on the outside edge, 5 V is in the middle, and the signal is on the side of the ESP32.
+
+## The solder plan
+
+`Ayan_Solder_steps.pdf` shows the job one step at a time, in 10 pages. This page shows all the wires together.
+
+<img src="Ayan_solder_plan.png" width="560" alt="All the wires on the back of the board">
+
+The plan is drawn for a 5 x 7 cm board. We built it on a 9 x 15 cm board, so our parts are in different holes. **The connections are the same, but do not count holes from the plan on our board.**
+
 ## Power
 
-- The laptop powers the ESP32.
-- The 5 V adapter powers the servos through the DC jack.
-- The ESP32 GND must join the servo GND. The servos can move randomly without it.
-- Never put servo 5 V on the ESP32 or the 3.3 V group.
-- Test one servo at a time on the breadboard. All six together can overheat it. The final build uses a zero PCB, the screw block and thicker wire.
+- The laptop powers the ESP32 through USB. Its VIN pin stays empty.
+- The LRS-50-5 power supply will power the servos with 5 V.
+- Every ground joins at one line. The servos can move randomly without a shared ground.
+- Never put servo 5 V on the ESP32, the joystick or the tilt sensor.
+- Two 1000 uF capacitors go across 5 V and ground. The stripe goes to ground.
 
-## Next version
+**A mentor must wire and check the 230 V side.**
 
-Solder the circuit onto a zero PCB and fit it inside the printed base.
+## Check before power
+
+Take the ESP32 out if it is in a socket. Unplug everything. Set the multimeter to beep.
+
+| Touch these two | It should |
+|---|---|
+| 5 V and ground | Not keep beeping |
+| 5 V and 3.3 V | Not beep |
+| VIN and the GND pin next to it | Not beep |
+| 3.3 V and ground | Not beep |
+| Ground on each plug and the shared ground line | Beep |
+| Each signal pin and its ESP32 pin | Beep |
 
 ## How the wiring changed
 
@@ -55,4 +78,10 @@ We found that the links between the screws were missing. They are marked on our 
 
 ### 5. Power on the breadboard
 
-The current version, at the top of this page. The DC jack feeds the breadboard and the screw block is left out for now.
+<img src="Old_versions/Ayan_wiring_5_breadboard.png" width="600" alt="Breadboard wiring at the end of day 1">
+
+The end of day 1. The DC jack fed the breadboard, and the screw block was left out.
+
+### 6. One soldered board
+
+The current version, at the top of this page. The first solder plan had one thick ground line. Now every ground has its own wire to one shared line.
