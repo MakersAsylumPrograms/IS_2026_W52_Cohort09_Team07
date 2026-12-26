@@ -2,6 +2,8 @@
 ## 2026 Week 52 Cohort 09 Team 07
 ## Stewart Platform
 
+**[Project wiki](https://github.com/MakersAsylumPrograms/IS_2026_W52_Cohort09_Team07/wiki)** | **[Full build story](Photos_Videos/README.md)** | **[Wiring](Electronics/README.md)** | **[CAD](CAD/README.md)**
+
 ### Problem Statement
 
 How can we develop a low-cost, six-degree-of-freedom platform that maintains stability during movement while supporting multiple engineering applications?
@@ -14,7 +16,7 @@ A rotary Stewart platform that uses 6 servo motors to control the platform, driv
 
 ## Our story
 
-### Day 1: Make it work on a table
+### Day 1, 24 December 2026: Make it work on a table
 
 We started with a pile of parts and one question. Can a joystick move six servos?
 
@@ -24,7 +26,7 @@ By the end of the day we had working joystick readings, a messy box of wires and
 
 <img src="Photos_Videos/Images/Ayan_02_numbering_the_servos.jpg" height="260" alt="Numbering the servos"> <img src="Photos_Videos/Images/Ayan_08_joystick_and_esp32.jpg" height="260" alt="Joystick and ESP32 wired up"> <img src="Photos_Videos/Images/Ayan_11_new_wiring_in_a_box.jpg" height="260" alt="The wiring in a box at the end of day 1">
 
-### Day 2: Turn it into a real machine
+### Day 2, 26 December 2026: Turn it into a real machine
 
 Day 2 was about getting off the breadboard and off the screen.
 
@@ -40,6 +42,8 @@ Day 2 was about getting off the breadboard and off the screen.
 
 ## Where we are now
 
+At the end of day 2, 26 December 2026.
+
 | Part | Status |
 |---|---|
 | Hexagon plate | Cut from acrylic |
@@ -54,6 +58,7 @@ Day 2 was about getting off the breadboard and off the screen.
 
 | I want to see | Open this |
 |---|---|
+| Our project wiki, with a page for each day | [Wiki](https://github.com/MakersAsylumPrograms/IS_2026_W52_Cohort09_Team07/wiki) |
 | The full build story and photos | [Photos_Videos](Photos_Videos) |
 | The 3D model, print files and laser file | [CAD](CAD) |
 | The wiring and how we soldered it | [Electronics](Electronics) |

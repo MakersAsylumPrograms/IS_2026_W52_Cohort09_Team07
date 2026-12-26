@@ -1,0 +1,130 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="hwblock" name="HW Block Diagram">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;ul style=&quot;box-sizing: border-box; padding-left: 2rem; margin-top: 0px; margin-bottom: 1rem; margin-block: 0px; padding-inline-start: 24px; color: rgb(245, 247, 251); font-family: system-ui, &amp;quot;SF Pro&amp;quot;, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Almaden Sans&amp;quot;, Roboto, Ubuntu, Helvetica, Arial; font-size: 14px; text-align: start; white-space: pre-wrap; background-color: rgb(41, 47, 55);&quot;&gt;&lt;li style=&quot;box-sizing: border-box; margin-left: 0px;&quot;&gt;&lt;p style=&quot;box-sizing: border-box; margin: 0px; word-break: break-word; overflow: hidden; display: initial;&quot;&gt;1 × ESP32 Dev module&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-left: 0px;&quot;&gt;&lt;p style=&quot;box-sizing: border-box; margin: 0px; word-break: break-word; overflow: hidden; display: initial;&quot;&gt;6 × MG996R servo motors&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-left: 0px;&quot;&gt;&lt;p style=&quot;box-sizing: border-box; margin: 0px; word-break: break-word; overflow: hidden; display: initial;&quot;&gt;1 × KY-023 joystick&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-left: 0px;&quot;&gt;&lt;p style=&quot;box-sizing: border-box; margin: 0px; word-break: break-word; overflow: hidden; display: initial;&quot;&gt;1 × Reset push button (optional)&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-left: 0px;&quot;&gt;&lt;p style=&quot;box-sizing: border-box; margin: 0px; word-break: break-word; overflow: hidden; display: initial;&quot;&gt;1 × External servo power supply&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-left: 0px;&quot;&gt;&lt;p style=&quot;box-sizing: border-box; margin: 0px; word-break: break-word; overflow: hidden; display: initial;&quot;&gt;1 × Power distribution board&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-left: 0px;&quot;&gt;&lt;p style=&quot;box-sizing: border-box; margin: 0px; word-break: break-word; overflow: hidden; display: initial;&quot;&gt;Jumper wires&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-left: 0px;&quot;&gt;&lt;p style=&quot;box-sizing: border-box; margin: 0px; word-break: break-word; overflow: hidden; display: initial;&quot;&gt;1 × Power switch&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-left: 0px;&quot;&gt;&lt;p style=&quot;box-sizing: border-box; margin: 0px; word-break: break-word; overflow: hidden; display: initial;&quot;&gt;IMU sensor&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="205" width="230" x="500" y="-15" as="geometry" />
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" value="Controller&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;You move the Stick&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;div&gt;&lt;font style=&quot;&quot;&gt;ESP32 Dev module&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;Turns the stick into 6 servo angles&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="650" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="osYIoS3HNW1dBiWRb7gS-9" edge="1" parent="1" source="atx0zvDxJW3m_gNUfZl0-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="osYIoS3HNW1dBiWRb7gS-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="atx0zvDxJW3m_gNUfZl0-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font&gt;#3 Rotary servo&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 9px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Arms turn and push the rods&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="880" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font&gt;#4 Rotary servo&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 9px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Arms turn and push the rods&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="880" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font&gt;#5 Rotary servo&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 9px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Arms turn and push the rods&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="880" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font&gt;#6 Rotary servo&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 9px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Arms turn and push the rods&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="880" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font&gt;#2 Rotary servo&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 9px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Arms turn and push the rods&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="880" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font&gt;#1 Rotary servo&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 9px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Arms turn and push the rods&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="880" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-36" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-21" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="LHnWkTi1CMYa0P0UHOLW-30" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="720" y="370" as="sourcePoint" />
+            <mxPoint x="770" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-37" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-21" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="LHnWkTi1CMYa0P0UHOLW-33" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="720" y="370" as="sourcePoint" />
+            <mxPoint x="770" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-38" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-21" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="LHnWkTi1CMYa0P0UHOLW-31" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="720" y="370" as="sourcePoint" />
+            <mxPoint x="770" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-39" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-21" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="LHnWkTi1CMYa0P0UHOLW-35" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="720" y="370" as="sourcePoint" />
+            <mxPoint x="770" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-40" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-21" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="LHnWkTi1CMYa0P0UHOLW-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="720" y="370" as="sourcePoint" />
+            <mxPoint x="770" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-41" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-21" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="atx0zvDxJW3m_gNUfZl0-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="720" y="370" as="sourcePoint" />
+            <mxPoint x="770" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="Power supply" vertex="1">
+          <mxGeometry height="60" width="120" x="630" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-43" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-42" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="LHnWkTi1CMYa0P0UHOLW-21" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="720" y="430" as="sourcePoint" />
+            <mxPoint x="770" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LHnWkTi1CMYa0P0UHOLW-44" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-20" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="LHnWkTi1CMYa0P0UHOLW-21" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="690" y="440" as="sourcePoint" />
+            <mxPoint x="740" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="osYIoS3HNW1dBiWRb7gS-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Plane/Table&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1049" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="osYIoS3HNW1dBiWRb7gS-2" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-33" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="910" y="380" as="sourcePoint" />
+            <mxPoint x="1100" y="370.84" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="osYIoS3HNW1dBiWRb7gS-3" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-31" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="910" y="380" as="sourcePoint" />
+            <mxPoint x="1070" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="osYIoS3HNW1dBiWRb7gS-4" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-30" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="osYIoS3HNW1dBiWRb7gS-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="910" y="380" as="sourcePoint" />
+            <mxPoint x="960" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="osYIoS3HNW1dBiWRb7gS-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="osYIoS3HNW1dBiWRb7gS-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1030" y="340" as="sourcePoint" />
+            <mxPoint x="960" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="osYIoS3HNW1dBiWRb7gS-6" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-34" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="osYIoS3HNW1dBiWRb7gS-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="910" y="380" as="sourcePoint" />
+            <mxPoint x="960" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="osYIoS3HNW1dBiWRb7gS-7" edge="1" parent="1" source="LHnWkTi1CMYa0P0UHOLW-35" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.429;entryY=-0.017;entryDx=0;entryDy=0;entryPerimeter=0;" target="osYIoS3HNW1dBiWRb7gS-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="910" y="380" as="sourcePoint" />
+            <mxPoint x="1090" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

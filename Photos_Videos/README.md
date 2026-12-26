@@ -1,8 +1,8 @@
 # Our build journey
 
-**Jump to:** [Day 1](#day-1-make-it-work-on-a-table) | [Day 2](#day-2-turn-it-into-a-real-machine) | [What is next](#what-is-next)
+**Jump to:** [Day 1, 24 December](#day-1-24-december-2026-make-it-work-on-a-table) | [Day 2, 26 December](#day-2-26-december-2026-turn-it-into-a-real-machine) | [What is next](#what-is-next)
 
-# Day 1: Make it work on a table
+# Day 1, 24 December 2026: Make it work on a table
 
 **Goal:** read a joystick and move six servos.
 
@@ -46,7 +46,7 @@ Our mentor suggested leaving out the screw block for now. The DC jack now feeds 
 
 The joystick worked, the 3D model was done and nothing was printed. We knew the breadboard was only for testing. The next step was to solder it properly and build the body.
 
-# Day 2: Turn it into a real machine
+# Day 2, 26 December 2026: Turn it into a real machine
 
 **Goal:** get off the breadboard, print the first parts and build the lower half.
 
@@ -103,7 +103,11 @@ Our first solder plan used two thick lines, one for 5 V and one for ground. We c
 
 We also used a bigger board than we planned, 9 x 15 cm and not 5 x 7 cm. So the bottom box has to change to fit it.
 
-The full plan is in [Electronics](../Electronics/README.md).
+This is how our board is connected:
+
+<img src="../Electronics/Ayan_board_wiring.png" width="820" alt="Wiring diagram of our circuit board">
+
+The pin table and the checks are in [Electronics](../Electronics/README.md).
 
 ### 5. Faster code
 

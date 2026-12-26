@@ -12,7 +12,7 @@
 3. Install the library `ESP32Servo`.
 4. Upload, then open the Serial Monitor at 115200 baud.
 
-In the main code, type `?` for the commands and `x` to stop everything. The servos stay off until you press the joystick button or send a command.
+In the main code, type `?` for the commands and `x` to stop everything. In this code the servos stay off until you press the joystick button or send a command.
 
 ## The fast joystick code
 
@@ -23,7 +23,7 @@ Two numbers at the top change how it feels.
 | `SERVO_SPEED`, in degrees each second | 300 | 60 |
 | `MAX_TILT`, in degrees | 8 | 3 |
 
-Leave the stick alone when it starts, because it reads the middle position first. Press the stick to switch the servos off or on. If a servo turns the wrong way, change its sign in `TURN`.
+**The servos switch on by themselves about 2 seconds after this code starts.** Keep hands away. Leave the stick alone when it starts, because it reads the middle position first. Press the stick to switch the servos off or on. If a servo turns the wrong way, change its sign in `TURN`.
 
 Both codes passed tests on a computer. Neither has moved the finished platform yet. The day 1 code uses the day 1 sizes, so use the fast code with the new parts.
 

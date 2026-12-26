@@ -1,8 +1,18 @@
 # Wiring
 
-The team flow and hardware diagrams are in `Diagrams`.
+This page matches the machine on 26 December 2026, the end of day 2.
 
-On day 2 the circuit moved from a breadboard to one soldered zero PCB.
+## The whole system
+
+<img src="Diagrams/Team07_HW.png" width="820" alt="Hardware diagram">
+
+The laptop powers the ESP32. The power supply powers only the servos. They share one ground.
+
+## Our circuit board
+
+On day 2 the circuit moved from a breadboard to one soldered zero PCB. This diagram shows how it is connected.
+
+<img src="Ayan_board_wiring.png" width="900" alt="Wiring diagram of our 9 x 15 cm board, seen from the front">
 
 <img src="../Photos_Videos/Images/Ayan_17_board_front.jpg" height="380" alt="Front of our board"> <img src="../Photos_Videos/Images/Ayan_18_solder_side.jpg" height="380" alt="Back of our board">
 
@@ -19,13 +29,19 @@ On day 2 the circuit moved from a breadboard to one soldered zero PCB.
 
 Each servo plug has three pins. Ground is on the outside edge, 5 V is in the middle, and the signal is on the side of the ESP32.
 
+## What the code does
+
+<img src="Diagrams/Team07_Flow.png" width="520" alt="Flow of the fast joystick code">
+
+You can edit both diagrams. Open the `.drawio` files in `Diagrams` with [draw.io](https://app.diagrams.net).
+
 ## The solder plan
 
 `Ayan_Solder_steps.pdf` shows the job one step at a time, in 10 pages. This page shows all the wires together.
 
 <img src="Ayan_solder_plan.png" width="560" alt="All the wires on the back of the board">
 
-The plan is drawn for a 5 x 7 cm board. We built it on a 9 x 15 cm board, so our parts are in different holes. **The connections are the same, but do not count holes from the plan on our board.**
+The plan is drawn for a 5 x 7 cm board. We built it on a 9 x 15 cm board, so our parts are in different holes. **The connections are the same, but do not count holes from the plan on our board.** Use the diagram at the top of this page for our board.
 
 ## Power
 
@@ -51,6 +67,8 @@ Take the ESP32 out if it is in a socket. Unplug everything. Set the multimeter t
 | Each signal pin and its ESP32 pin | Beep |
 
 ## How the wiring changed
+
+Steps 1 to 5 are from day 1, 24 December 2026. Step 6 is from day 2, 26 December 2026.
 
 ### 1. First plan
 
@@ -85,3 +103,9 @@ The end of day 1. The DC jack fed the breadboard, and the screw block was left o
 ### 6. One soldered board
 
 The current version, at the top of this page. The first solder plan had one thick ground line. Now every ground has its own wire to one shared line.
+
+### The first team diagrams
+
+<img src="Old_versions/Team07_HW_first.png" width="420" alt="First hardware diagram"> <img src="Old_versions/Team07_Flow_first.png" width="380" alt="First flow diagram">
+
+These had a power switch, a reset button and the supply feeding the ESP32. We do not use those now. The files are in `Old_versions`.

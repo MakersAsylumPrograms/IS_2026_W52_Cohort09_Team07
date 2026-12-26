@@ -8,7 +8,7 @@ By Ayan.
 
 | I want to | Open this |
 |---|---|
-| Look at the whole machine | `Ayan_Full_assembly.step` |
+| Look at the whole machine | `Ayan_Full_assembly.step`, opens in Shapr3D too |
 | Change the design | `Ayan_Stewart_Platform.FCStd` in FreeCAD |
 | Open one part in Shapr3D or another CAD app | `STEP` |
 | Print one part | `3MF`, or `STL` for the same shapes |
@@ -41,6 +41,8 @@ The plane and the maze are extra. The platform works without them.
 | 2 | Bigger slot, measured from a photo of our horn | The real horn did not fit version 1 |
 | 3 | The nut sits higher up | The screw on our ball joints is under 4.5 mm |
 
+The full model shows version 2 with its raised part cut flat, because those are the cranks we printed. The FreeCAD file has version 3.
+
 ## Before you use these files
 
 - The circuit board in the model is 5 x 7 cm. Our soldered board is 9 x 15 cm, so **the bottom box has to change before we print it**.
@@ -50,7 +52,7 @@ The plane and the maze are extra. The platform works without them.
 
 ## How the CAD changed
 
-The older full models are in `Old_versions`. They open in Shapr3D.
+The older full models are in `Old_versions`. They open in Shapr3D. Version 5 is from day 2, 26 December 2026.
 
 ### Version 1: flat base
 
@@ -80,11 +82,12 @@ The plane got a cabin, windows and curved wings. The power supply still had its 
 
 <img src="Ayan_model.png" width="480" alt="Version 5">
 
-The current version, from day 2.
+The current version.
 
 - The power supply and the circuit board now share one hexagon box, so there is no second box.
 - The hexagon plate is flat, so it can be cut from acrylic.
 - The USB port and the joystick cable come out at the front.
 - The magnet holes are open from below. We no longer pause a print to add magnets.
 - The labels are a separate print.
+- The ball joints use their own short screws.
 - The model is parametric. Change a size in FreeCAD and the parts follow.

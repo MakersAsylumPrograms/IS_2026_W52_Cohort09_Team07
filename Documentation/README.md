@@ -4,8 +4,9 @@
 |---|---|
 | [Ayan_Assembly_steps.pdf](Ayan_Assembly_steps.pdf) | How to put the whole machine together, in 11 picture pages |
 | [Ayan_design_notes.md](Ayan_design_notes.md) | Geometry, maths, commands and printed part sizes |
-| [BOM.csv](BOM.csv) | The team parts list |
-| [Ayan_BOM_changes.csv](Ayan_BOM_changes.csv) | What changed in the parts list, and why |
+| [BOM.csv](BOM.csv) | The parts list for the machine as it is now, 26 December 2026 |
+| [Ayan_BOM_changes.csv](Ayan_BOM_changes.csv) | What changed from the first list, and why |
+| [Old_versions/BOM_first.csv](Old_versions/BOM_first.csv) | The first parts list |
 
 One page from the assembly guide:
 
