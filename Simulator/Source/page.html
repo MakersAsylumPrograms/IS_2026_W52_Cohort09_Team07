@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stewart platform live view</title>
+<style>
+:root{color-scheme:light;--ink:#16191c;--soft:#5b646b;--line:#dde1e5;--ask:#1a73c7;--real:#e0612a}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:12px 20px;border-bottom:1px solid var(--line)}
+h1{font-size:22px;line-height:1.1;margin:0 auto 0 0;font-weight:650}h2{font-size:15px;margin:0 0 8px;font-weight:650}
+button{font:600 15px/1 inherit;font-family:inherit;height:44px;padding:0 16px;border-radius:8px;border:1px solid #b9c0c6;background:#fff;color:var(--ink);cursor:pointer}button:hover{background:#f1f3f5}button:disabled{opacity:.4;cursor:default}button:focus-visible{outline:3px solid #8fc1f0;outline-offset:2px}
+#go{background:var(--ask);border-color:var(--ask);color:#fff}#stop{background:#c3271b;border-color:#c3271b;color:#fff}#stop.start{background:#18794a;border-color:#18794a}
+#say{flex-basis:100%;margin:0;color:var(--soft);font-size:15px}#say:empty{display:none}#say.bad{color:#a81e13;font-weight:600}
+main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(330px,1fr);min-height:calc(100vh - 70px)}
+#stage{position:relative;background:#d5dee4;min-height:440px;overflow:hidden}#stage canvas{position:absolute;inset:0;display:block;touch-action:none}
+#ex{position:absolute;left:16px;top:16px;background:#ffd84a;color:#16191c;font-weight:650;padding:8px 12px;border-radius:8px;max-width:calc(100% - 32px)}#ex[hidden]{display:none}
+#cap{position:absolute;left:16px;right:16px;bottom:14px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;pointer-events:none}#mode{font-size:20px;font-weight:650;flex-basis:100%}#sensor{flex-basis:100%;font-size:15px}
+.k{display:inline-flex;align-items:center;gap:7px;font-size:15px}.k::before{content:"";width:16px;height:4px;border-radius:2px;background:var(--c)}
+aside{padding:16px 20px;display:grid;gap:16px;align-content:start}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{font-weight:500;color:var(--soft);font-size:14px;text-align:left;padding:0 0 4px}td{padding:5px 0;border-top:1px solid var(--line);font-size:20px;font-weight:650;white-space:nowrap}td:first-child{font-size:15px;font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.two p{margin:0;color:var(--soft);font-size:14px}.two p b{display:block;color:var(--ink);font-size:20px;font-variant-numeric:tabular-nums}
+canvas.c{width:100%;height:118px;display:block;touch-action:none}
+.sv{display:grid;grid-template-columns:26px 1fr 42px;gap:8px;align-items:center;font-size:14px;height:21px}.sv i{position:relative;height:8px;background:#e9ecef;border-radius:4px}.sv i::after{content:"";position:absolute;left:50%;top:-3px;width:1px;height:14px;background:#8a949b}.sv u{position:absolute;top:0;height:8px;background:#4a555d;border-radius:4px}.sv b{font-weight:650}.sv span{text-align:right;font-variant-numeric:tabular-nums}
+#pad{width:96px;height:96px;border-radius:50%;background:#e9ecef;position:relative;flex:none}#dot{position:absolute;left:36px;top:36px;width:24px;height:24px;border-radius:50%;background:var(--ink)}
+.j{display:flex;gap:14px;align-items:center;font-size:14px;color:var(--soft);white-space:pre-wrap}pre{margin:0;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}
+#stage{position:sticky;top:0;align-self:start;height:calc(100vh - 104px)}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}#stage{position:relative;height:62vh}}
+#game{position:relative;height:calc(100vh - 69px);min-height:420px;background:#10161c;overflow:hidden;color:#fff}#game:fullscreen{height:100vh}#game[hidden]{display:none}
+#game canvas{position:absolute;inset:0;width:100%;height:100%;display:block}#game .hud{pointer-events:none}
+#game .panel{position:absolute;left:0;top:0;bottom:0;width:min(470px,100%);padding:clamp(18px,4vh,40px) 32px;background:linear-gradient(90deg,rgba(9,16,23,.88),rgba(9,16,23,.72) 78%,rgba(9,16,23,0));overflow:auto;display:flex;flex-direction:column;align-items:flex-start;gap:14px}#game .panel>*{flex:none}#game .panel[hidden]{display:none}
+#game h2{font-size:clamp(34px,5vh,50px);line-height:1;margin:0;font-weight:750}#game .sub{margin:0;font-size:17px;max-width:34ch}
+#game button{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}#game button:hover{background:rgba(255,255,255,.22)}#game #ggo{background:#ff8a2b;border-color:#ff8a2b;color:#1b1005;font-size:18px;height:52px;padding:0 24px}#game #ggo:hover{background:#ffa04f}#game .ln{height:44px}
+#game .or{font-size:15px;opacity:.85;margin-top:-8px}
+#game .lv{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;width:min(390px,100%)}#game .lv button{height:auto;min-height:58px;padding:9px 12px;text-align:left;font-size:14px;line-height:1.25;display:grid;grid-template-columns:26px 1fr;column-gap:6px;font-weight:600}#game .lv b{font-size:22px;line-height:1.1;grid-row:span 2}#game .lv small{font-weight:400;font-size:13px;opacity:.8;grid-column:2}#game .lv .sel{background:rgba(255,138,43,.3);border-color:#ff8a2b}
+#game .how{display:grid;gap:6px;font-size:15px;max-width:390px}#game .how p{margin:0;display:grid;grid-template-columns:72px 1fr}
+#game .sw{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:15px}#game .sw label{display:flex;gap:8px;align-items:center;min-height:36px}#game .sw input{width:20px;height:20px;accent-color:#ff8a2b}#game .sw button{height:40px;font-size:14px}
+#game .st{font-size:46px;line-height:1}#game .st span{opacity:.25}#game .st .on{opacity:1;color:#ffb347}#game .nums{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}#game .nums p{margin:0;font-size:15px}#game .nums b{display:block;font-size:26px}
+#game .load{position:absolute;inset:0;display:grid;place-content:center;gap:14px;text-align:center;font-size:19px;background:#10161c;z-index:3}#game .load i{display:block;width:min(320px,70vw);height:6px;background:rgba(255,255,255,.18);border-radius:3px;overflow:hidden}#game .load u{display:block;height:100%;width:0;background:#ff8a2b}
+#gv{position:absolute;inset:0}#warn{position:absolute;left:50%;top:14px;transform:translateX(-50%);z-index:2;background:#ffd84a;color:#16191c;font-weight:650;padding:8px 12px;border-radius:8px;text-align:center;max-width:calc(100% - 32px)}#warn[hidden],#load[hidden],main[hidden],button[hidden]{display:none!important}#play,#air{background:#16191c;border-color:#16191c;color:#fff}#play:hover,#air:hover{background:#333a40}
+</style></head><body>
+<header><h1>Stewart platform live view</h1><button id="play">Fly the jet</button><button id="air">Fly the A380</button><button id="go">Connect to ESP32</button><button id="stop" disabled>Stop servos</button><button id="level">Set level</button><button id="save" disabled>Save data</button><p id="say" role="status"></p></header>
+<main id="live"><section id="stage" aria-label="3D view of the platform"><div id="ex">Example movement. Connect to see your real platform.</div><div id="cap"><span id="mode"></span><span id="sensor"></span><span class="k" style="--c:var(--real)">Real, from the sensor</span><span class="k" style="--c:var(--ask)">Asked for by the code</span></div></section>
+<aside><table><thead><tr><th>Tilt</th><th><span class="k" style="--c:var(--ask)">Asked</span></th><th><span class="k" style="--c:var(--real)">Real</span></th></tr></thead><tbody><tr><td>Left and right</td><td id="ax">–</td><td id="rx">–</td></tr><tr><td>Front and back</td><td id="ay">–</td><td id="ry">–</td></tr></tbody></table>
+<div class="two"><p><b id="err">–</b>usual difference</p><p><b id="lag">–</b>delay before the plate follows</p></div>
+<div><h2>Left and right</h2><canvas class="c" id="c1"></canvas></div><div><h2>Front and back</h2><canvas class="c" id="c2"></canvas></div>
+<div class="two"><div><h2>Cranks</h2><div id="servos"></div></div><div><h2>Joystick</h2><div class="j"><div id="pad"><div id="dot"></div></div><div><span id="joy"></span></div></div></div></div>
+<div><h2>Sensor readings</h2><pre id="raw"></pre><p id="rate" style="margin:4px 0 0;font-size:14px;color:var(--soft)"></p></div></aside></main>
+<section id="game" hidden aria-label="Flying game"><div id="gv"></div><div id="warn" hidden>The servos are off, so the platform will not move. Go back to live view and press the stick to start them.</div><div class="load" id="load"><span id="lt">Loading</span><i><u id="lb"></u></i></div></section>
+<script>/*JS*/</script></body></html>

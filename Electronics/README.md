@@ -1,6 +1,6 @@
 # Wiring
 
-This page matches the machine on 26 December 2026, the end of day 2.
+This page matches the machine on 27 December 2026, the end of day 3.
 
 ## The whole system
 
@@ -21,7 +21,8 @@ On day 2 the circuit moved from a breadboard to one soldered zero PCB. This diag
 | Part | Pin | ESP32 |
 |---|---|---|
 | Servos S1 to S6 | Orange signal wire | 13, 27, 26, 25, 33, 32 |
-| Joystick | VRx, VRy, SW | 34, 35, 4 |
+| Joystick | VRx, VRy | 34, 35 |
+| Joystick | SW | Not used since day 3. Leave it unplugged |
 | Joystick | +5V pin | 3V3, never 5 V |
 | Tilt sensor | SCL, SDA | 22, 21 |
 | Tilt sensor | VCC | 3V3 |
@@ -29,7 +30,15 @@ On day 2 the circuit moved from a breadboard to one soldered zero PCB. This diag
 
 Each servo plug has three pins. Ground is on the outside edge, 5 V is in the middle, and the signal is on the side of the ESP32.
 
+## Where the tilt sensor goes
+
+Under the round plate, in the exact middle, with the pins pointing down.
+
+<img src="Ayan_IMU_placement.png" width="560" alt="Where the tilt sensor goes under the round plate">
+
 ## What the code does
+
+This is the flow of the day 2 code. The day 3 code works the same way, but it starts by itself and does not use the button. It also sends the sensor readings to the laptop.
 
 <img src="Diagrams/Team07_Flow.png" width="520" alt="Flow of the fast joystick code">
 
@@ -46,7 +55,7 @@ The plan is drawn for a 5 x 7 cm board. We built it on a 9 x 15 cm board, so our
 ## Power
 
 - The laptop powers the ESP32 through USB. Its VIN pin stays empty.
-- The LRS-50-5 power supply will power the servos with 5 V.
+- The LRS-50-5 power supply powers the servos with 5 V.
 - Every ground joins at one line. The servos can move randomly without a shared ground.
 - Never put servo 5 V on the ESP32, the joystick or the tilt sensor.
 - Two 1000 uF capacitors go across 5 V and ground. The stripe goes to ground.

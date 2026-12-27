@@ -2,7 +2,7 @@
 ## 2026 Week 52 Cohort 09 Team 07
 ## Stewart Platform
 
-**[Project wiki](https://github.com/MakersAsylumPrograms/IS_2026_W52_Cohort09_Team07/wiki)** | **[Full build story](Photos_Videos/README.md)** | **[Wiring](Electronics/README.md)** | **[CAD](CAD/README.md)**
+**[Project wiki](https://github.com/MakersAsylumPrograms/IS_2026_W52_Cohort09_Team07/wiki)** | **[Full build story](Photos_Videos/README.md)** | **[Simulator](Simulator/README.md)** | **[Wiring](Electronics/README.md)** | **[CAD](CAD/README.md)**
 
 ### Problem Statement
 
@@ -38,30 +38,45 @@ Day 2 was about getting off the breadboard and off the screen.
 
 <img src="Photos_Videos/Images/Ayan_14_servos_on_the_acrylic_plate.jpg" height="300" alt="Six servos on the acrylic hexagon plate"> <img src="Photos_Videos/Images/Ayan_16_cranks_and_ball_joints.jpg" height="300" alt="Two cranks with red ball joints"> <img src="Photos_Videos/Images/Ayan_18_solder_side.jpg" height="300" alt="The soldered side of the board">
 
+### Day 3, 27 December 2026: Make it move
+
+**The top half went on.** We drilled the round plate, fitted six steel rods and put the tilt sensor under the middle.
+
+**The first try went wrong.** Every servo jumped in a different direction, because the cranks were fitted before the servos were centred. We centred all six, put the cranks back on level and tried again. This time the plate followed the joystick.
+
+**Then we gave it something to fly.** The laptop now shows a live 3D copy of the platform, using the tilt sensor. The same page has a jet game with rings, bridges and tunnels, and an A380 flight simulator with its own airport. The joystick flies them and the platform moves too.
+
+<img src="Photos_Videos/Videos/Ayan_joystick_moves_the_platform.gif" height="300" alt="The plate tilting as the joystick moves"> <img src="Photos_Videos/Images/Ayan_22_plane_on_the_platform.jpg" height="300" alt="The model plane on the platform">
+
+<img src="Photos_Videos/Images/Ayan_20_live_view_copies_the_platform.jpg" width="410" alt="The platform beside its live copy"> <img src="Simulator/Images/Ayan_game_bridge.jpg" width="410" alt="The jet game, flying under a bridge">
+
 **[Read the full story, with every photo](Photos_Videos/README.md)**
 
 ## Where we are now
 
-At the end of day 2, 26 December 2026.
+At the end of day 3, 27 December 2026.
 
 | Part | Status |
 |---|---|
-| Hexagon plate | Cut from acrylic |
-| Servo brackets | Printed, with all six servos bolted on |
-| Cranks | Printed, with ball joints on the ends |
-| Circuit board | Soldered. We still have to test it with a multimeter |
-| Rods and round plate | Next |
-| Bottom box and joystick box | Next |
-| First full movement | Not done yet |
+| Hexagon plate, brackets, cranks and servos | Done |
+| Rods and round plate | Done |
+| Circuit board | Soldered and running the platform |
+| Joystick control | Works. We still have to check the last change to the servo directions |
+| Live view with the tilt sensor | Works |
+| Jet game | Works with the joystick |
+| A380 simulator | Works on a computer. Next we check the platform with it |
+| Model plane | Printed, held on with tape for now |
+| Bottom box | Drawn again for our board. Not printed yet |
 
 ## Find things
 
 | I want to see | Open this |
 |---|---|
 | Our project wiki, with a page for each day | [Wiki](https://github.com/MakersAsylumPrograms/IS_2026_W52_Cohort09_Team07/wiki) |
-| The full build story and photos | [Photos_Videos](Photos_Videos) |
+| The full build story, photos and videos | [Photos_Videos](Photos_Videos) |
 | The 3D model, print files and laser file | [CAD](CAD) |
 | The wiring and how we soldered it | [Electronics](Electronics) |
+| The live view, the jet game and the A380 | [Simulator](Simulator) |
 | The code | [Code](Code) |
 | How to put it together, the parts list and the maths | [Documentation](Documentation) |
 

@@ -24,12 +24,27 @@ The number after x in a file name is how many you need. PLA, PETG or TPU at the 
 | Servo brackets, 3 | Printed |
 | Cranks, 6 | Printed |
 | Hexagon plate | Cut from acrylic, so it does not need printing |
-| Round plate | To print |
-| Bottom box, mains cover and supply clamp | To print |
-| Joystick box and lid | To print |
+| Round plate | Printed. We drilled the holes in its lugs by hand |
+| Model plane | Printed, and on the platform |
+| Joystick box and lid | Printed |
+| Bottom box and supply clamp | To print |
 | Feet and labels | To print |
 
 The plane and the maze are extra. The platform works without them.
+
+## The new plane
+
+<img src="Ayan_F22_model.png" width="640" alt="The model plane from four sides">
+
+New on day 3. A display model of an F-22, with a stand that holds four magnets. It is a solid model with no moving parts and no weapons. It prints on two plates, `Ayan_F22_plate_1` and `Ayan_F22_plate_2`.
+
+## The new bottom box
+
+<img src="Ayan_bottom_box_guide.png" width="480" alt="Where to cut the board, and where everything sits in the box">
+
+Also from day 3. The outside is the same size, but the inside now fits our circuit board after the empty part is cut off.
+
+**Measure before you print.** We took these sizes from photos. The board should be 90 mm wide and 72 mm long after the cut. This box has not been printed yet.
 
 ## How the crank changed
 
@@ -45,14 +60,14 @@ The full model shows version 2 with its raised part cut flat, because those are 
 
 ## Before you use these files
 
-- The circuit board in the model is 5 x 7 cm. Our soldered board is 9 x 15 cm, so **the bottom box has to change before we print it**.
+- `Ayan_Full_assembly.step` and the picture at the top are from day 2. They still show the old box and the old plane. The separate files and the FreeCAD file have the new box.
 - The maze file is from version 4. Its magnets still go in during a print pause at 6.6 mm.
 - A mentor must wire and check the 230 V side. The mains cover is meant to keep fingers away from those screws.
-- Ask a mentor to check a part before you rely on it. The design has been checked on a computer, and most of it has not been built yet.
+- Ask a mentor to check a part before you rely on it. The design has been checked on a computer. The box has not been built yet.
 
 ## How the CAD changed
 
-The older full models are in `Old_versions`. They open in Shapr3D. Version 5 is from day 2, 26 December 2026.
+The older full models are in `Old_versions`. They open in Shapr3D. Version 5 is from day 2, 26 December 2026. On day 3 we changed its bottom box and its plane. The old ones are in `Old_versions/v5_parts`.
 
 ### Version 1: flat base
 

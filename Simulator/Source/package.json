@@ -1,0 +1,7 @@
+{
+  "name": "stewart-platform-live-view",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "build": "esbuild main.js --bundle --minify --format=iife --loader:.json=json --outfile=b.js && node pack.mjs" },
+  "dependencies": { "esbuild": "0.28.2", "three": "0.160.0" }
+}

@@ -1,6 +1,6 @@
 # Our build journey
 
-**Jump to:** [Day 1, 24 December](#day-1-24-december-2026-make-it-work-on-a-table) | [Day 2, 26 December](#day-2-26-december-2026-turn-it-into-a-real-machine) | [What is next](#what-is-next)
+**Jump to:** [Day 1, 24 December](#day-1-24-december-2026-make-it-work-on-a-table) | [Day 2, 26 December](#day-2-26-december-2026-turn-it-into-a-real-machine) | [Day 3, 27 December](#day-3-27-december-2026-make-it-move) | [What is next](#what-is-next)
 
 # Day 1, 24 December 2026: Make it work on a table
 
@@ -117,14 +117,105 @@ While the hardware was being built, we wrote a faster version of the joystick co
 
 The lower half is standing. Six servos, six cranks and six ball joints are on the plate, and the circuit is on one board. It has not moved under its own power yet.
 
+# Day 3, 27 December 2026: Make it move
+
+**Goal:** finish the top half, make the platform follow the joystick, and give it something to fly.
+
+### 1. Drilling the round plate
+
+The round plate came off the printer with six lugs, one for each rod. We opened up the holes in the lugs with a hand drill so the ball joint screws could go in.
+
+<img src="Images/Ayan_19_drilling_the_round_plate.jpg" height="420" alt="Drilling a lug on the round plate">
+
+[Watch the drilling](Videos/Ayan_drilling_the_round_plate.mp4)
+
+Then the six steel rods went on, with a ball joint at each end. The tilt sensor went under the middle of the plate.
+
+### 2. The first try went wrong
+
+We plugged everything in and pressed the button. Every servo jumped in a different direction.
+
+The code was fine. The cranks had been fitted without knowing where the middle of each servo was. So we fixed it in this order:
+
+1. Upload a small code that only puts all six servos in the middle and holds them there.
+2. Take the cranks off and put them back on level.
+3. Go back to the joystick code.
+
+**What we learned:** centre the servos first, then fit the cranks.
+
+### 3. It moves
+
+After that the plate followed the stick.
+
+<img src="Videos/Ayan_joystick_moves_the_platform.gif" height="420" alt="The plate tilting as the joystick moves">
+
+[Watch the full video](Videos/Ayan_joystick_moves_the_platform.mp4)
+
+It worked, but it did not feel good yet. We changed three things:
+
+| Problem | What we changed |
+|---|---|
+| It hardly moved | We started small on purpose. Then we worked out the real limits from the CAD and raised the tilt to 15° to the sides and 14° front and back |
+| The movement was choppy | The servo library could only move in steps of nearly 2°. We now control the servo signal directly, in much finer steps |
+| The start circle stopped halfway | The tilt faded in and out during the circle. Now it does one full circle |
+
+### 4. A live copy on the laptop
+
+We wanted to see what the platform was doing in numbers. So we made a page that shows a 3D copy of our CAD model. The copy moves with the readings from the tilt sensor.
+
+<img src="Videos/Ayan_live_view_copies_the_platform.gif" width="640" alt="The real platform and its copy on the laptop moving together">
+
+[Watch the full video](Videos/Ayan_live_view_copies_the_platform.mp4)
+
+The page shows the tilt we asked for next to the tilt we really got. In this video they were usually about 2.9° apart, and the plate followed 0.04 seconds later.
+
+<img src="Images/Ayan_20_live_view_copies_the_platform.jpg" width="820" alt="The platform beside the live view">
+
+### 5. A game to fly
+
+A joystick and a tilting platform felt like a cockpit, so we built a game into the same page. You fly a jet through rings, under bridges and through tunnels in the mountains. The platform tilts with you.
+
+<img src="../Simulator/Images/Ayan_game_bridge.jpg" width="410" alt="Flying under a red bridge"> <img src="../Simulator/Images/Ayan_game_tunnel.jpg" width="410" alt="Flying into a tunnel">
+
+<img src="Images/Ayan_21_round_plate_and_the_game.jpg" height="420" alt="The platform beside the game menu">
+
+Playing it showed us some problems:
+
+- Pressing the stick paused the game and switched the servos off. Now the press does nothing at all.
+- The first version had enemies to shoot, on the same button. We took them out and kept it about flying.
+- The servos jumped straight to the end. Now they glide there, and we tuned that until it felt quick again.
+
+### 6. An airliner too
+
+Next we added a calmer simulator. It has an airport, a runway and an Airbus A380 in our own Vortex colours. You can take off, fly a round trip and land. The platform is meant to copy the tilt of the plane.
+
+<img src="../Simulator/Images/Ayan_A380_take_off.jpg" width="410" alt="Rolling down the runway"> <img src="../Simulator/Images/Ayan_A380_pilot_seat.jpg" width="410" alt="Coming in to land, from the pilot seat">
+
+More pictures, and how to run it, are in [Simulator](../Simulator/README.md).
+
+### 7. The plane goes on top
+
+We swapped the old propeller plane for a detailed model jet and printed it. For now it is held on with red tape.
+
+<img src="Images/Ayan_22_plane_on_the_platform.jpg" height="420" alt="The model plane on the platform"> <img src="Images/Ayan_23_plane_from_behind.jpg" height="420" alt="The plane on the platform, in front of the game">
+
+### 8. A new bottom box
+
+Our soldered board is bigger than the one in the first design. We redrew the inside of the bottom box to fit it and kept the outside the same. The files are ready in [CAD](../CAD/README.md#the-new-bottom-box). It is not printed yet.
+
+### How day 3 ended
+
+The platform moves, follows the joystick, and has a live copy and two simulators. It also has a plane on top.
+
+One thing was still open. The platform leaned the opposite way to the stick, so we turned the direction of all six servos round in the code. We still have to check that on the real machine.
+
 # What is next
 
-1. Check every joint on the board with a multimeter before any power goes in.
-2. Set each servo to its middle position and put the cranks on level.
-3. Make the bottom box bigger for our circuit board.
-4. Cut six rods, 150 mm from ball to ball.
-5. Print the round plate, the bottom box and the joystick box.
-6. A mentor wires and checks the 230 V side of the power supply.
-7. First movement, slow and with a small tilt.
+1. Check that the plate leans the right way, with the stick and with the A380.
+2. Measure the circuit board, cut off the empty part and print the bottom box.
+3. Move the power supply and the board into the box. A mentor checks the 230 V side.
+4. Hold the plane on with magnets and not tape.
+5. Try the maze on top.
+6. Compare the asked tilt and the real tilt over a longer run.
 
 See also how the [CAD](../CAD/README.md#how-the-cad-changed) and the [wiring](../Electronics/README.md#how-the-wiring-changed) changed.
