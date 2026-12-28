@@ -1,38 +1,38 @@
-﻿Name of the Material/Component,Quantity,Reference Link,Additional Note
-"ESP32 30 pin dev board (WROOM-32, CP2102)",1,https://probots.co.in/esp32-30-pin-cp2102-development-board.html,"Reads the joystick, does the maths and moves the 6 servos"
-MG996R metal gear servo,6,https://www.electronicscomp.com/servo-motor,One for each leg
-Dual axis joystick module (KY-023),1,https://probots.co.in/joystick-module-dual-axis-xy-breakout-sensor.html,The controller
-MPU6050 tilt sensor (GY-521),1,https://hubtronics.in/gy-521-mpu-6050-gyro-accelerometer-module,Sits on the round plate. It is not needed to move the platform
-"Mean Well LRS-50-5 power supply, 5 V 10 A",1,https://electronicscomp.com/smps?order=ASC&page=4&sort=rating,Powers the servos only
-"3 pin power cord, 1.5 m, 10 A",1,https://www.electronicscomp.com/power-cord-for-computer,Mains to the power supply. A mentor must wire it
-Cable gland,1,,Holds the power cord where it enters the box
-"Zero PCB, 9 x 15 cm",1,,Our soldered circuit board
-"Male header strip 1x40, pack of 3",1,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-long-header-strip-pack-of-3/,The plugs on the circuit board
-Electrolytic capacitor 1000 uF 10 V,2,https://www.electronicscomp.com/1000uf-10v-electrolytic-capacitor,"Across 5 V and ground, for servo spikes"
-"Silicone wire 18 AWG, 1 m (red and black)",2,https://www.electronicscomp.com/18-to-22-awg,5 V and ground
-Female to female jumper wires,1,,Joystick and tilt sensor to the circuit board
-"USB data cable, 1 m",1,https://www.electronicscomp.com/search?page=1&search=usb+cable,Uploads the code and powers the ESP32 from the laptop
-Ball joint with its own M3 screw,12,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,"2 for each rod. The shop page lists 1 in a pack, so check the count"
-"M2 steel rod, cut to fit",6,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,150 mm from ball to ball. The cut end needs an M2 thread
-Neodymium magnet 10 x 3 mm,12,https://robomart.com/product/10mm-x-3mm-10x3-mm-neodymium-disc-strong-magnet/,Hold the plane or the maze on the round plate
-Clear acrylic sheet,1,,"The hexagon plate is laser cut from it. 4 mm thick in the design"
-M4 x 16 bolt and nut set,24,https://probots.co.in/m4x16mm-bolts-and-nuts.html,Servos to brackets
-"M3 x 10 bolt and nut set, pack of 10",4,https://www.electronicscomp.com/m3-x-10mm-chhd-bolt-and-nut-set-10-pieces-pack,"35 bolts and 24 nuts, with the plane"
-"M3 wide washer, 12 mm",2,,Hold the edges of the circuit board
-"Cable ties 200 mm, pack of 10",2,https://www.electronicscomp.com/200mm-cable-tie-pack-white,Keep the wires tidy
-Steel ball 6 mm,5,,Rolls in the maze
-"PLA, PETG and TPU filament",,,For the printed parts
-D-01 Bottom box,1,,Printed in PETG. Must grow to fit our circuit board first
-D-02 Hexagon plate,1,,"Cut from acrylic, not printed"
-D-03 Servo bracket,3,,Printed. Each one holds 2 servos
-D-04 Crank,6,,"Printed. Version 2 cut flat, or version 3"
-D-05 Round plate,1,,The moving plate
-D-06 Plane mount,1,,Extra. Holds the plane
-D-07 Maze tray,1,,Extra. Holds the maze
-D-08 Model plane,1,,Extra. 3 parts
-D-09 Joystick box and lid,1,,Holds the joystick
-D-10 Foot,4,,Printed in TPU. Stops sliding
-D-11 Mains cover,1,,Printed in PETG. Goes over the 230 V screws
-D-12 Supply clamp,1,,Printed in PETG. Holds the power supply down
-Only for table tests: 5 V 6 A adapter and DC jack,1,https://www.electronicscomp.com/5v-6a-dc-power-supply-adapter,Not in the final machine
-Only for table tests: 830 point breadboard and jumper wires,1,https://robu.in/product/mb102-830-points-solderless-prototype-pcb-breadboard-high-quality/,Not in the final machine
+﻿Name of the Material/Component,Quantity,Reference Link,Additional Note,Type,November price for all (INR)
+"ESP32 30 pin dev board (WROOM-32, CP2102)",1,https://probots.co.in/esp32-30-pin-cp2102-development-board.html,"Reads the joystick, does the maths and moves the 6 servos",Electrical,499
+MG996R metal gear servo,6,https://www.electronicscomp.com/servo-motor,One for each leg,Electrical,1254
+Dual axis joystick module (KY-023),1,https://probots.co.in/joystick-module-dual-axis-xy-breakout-sensor.html,The controller. The SW pin is not used,Electrical,49
+MPU6050 tilt sensor (GY-521),1,https://hubtronics.in/gy-521-mpu-6050-gyro-accelerometer-module,Under the round plate. It sends the tilt to the live view. The platform moves without it too,Electrical,189
+"Mean Well LRS-50-5 power supply, 5 V 10 A",1,https://electronicscomp.com/smps?order=ASC&page=4&sort=rating,Powers the servos only,Electrical,949
+"3 pin power cord, 1.5 m, 10 A",1,https://www.electronicscomp.com/power-cord-for-computer,Mains to the power supply. A mentor must wire it,Electrical,70
+Cable gland,1,,Holds the power cord where it enters the box,Electrical,Not in the November list
+"Zero PCB, 9 x 15 cm",1,,Our soldered circuit board,Electrical,Not in the November list
+"Male header strip 1x40, pack of 3",1,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-long-header-strip-pack-of-3/,The plugs on the circuit board,Electrical,Not in the November list
+Electrolytic capacitor 1000 uF 10 V,2,https://www.electronicscomp.com/1000uf-10v-electrolytic-capacitor,"Across 5 V and ground, for servo spikes",Electrical,20
+"Silicone wire 18 AWG, 1 m (red and black)",2,https://www.electronicscomp.com/18-to-22-awg,5 V and ground,Electrical,120
+Female to female jumper wires,1,,Joystick and tilt sensor to the circuit board,Electrical,Not in the November list
+"USB data cable, 1 m",1,https://www.electronicscomp.com/search?page=1&search=usb+cable,"Uploads the code, powers the ESP32 and joins it to the live view",Electrical,80
+Ball joint with its own M3 screw,12,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,"2 for each rod. The shop page lists 1 in a pack, so check the count",Mechanical,2094
+"M2 steel rod, cut to fit",6,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,150 mm from ball to ball. The cut end needs an M2 thread,Mechanical,In the ball joint price
+Neodymium magnet 10 x 3 mm,12,https://robomart.com/product/10mm-x-3mm-10x3-mm-neodymium-disc-strong-magnet/,"4 in the round plate, 4 for the plane stand and 4 for the maze",Mechanical,288
+Steel ball 6 mm,5,,Rolls in the maze,Mechanical,50
+M4 x 16 bolt and nut set,24,https://probots.co.in/m4x16mm-bolts-and-nuts.html,Servos to brackets,Fastener,96
+"M3 x 10 bolt and nut set, pack of 10",4,https://www.electronicscomp.com/m3-x-10mm-chhd-bolt-and-nut-set-10-pieces-pack,"For the brackets, plates and boxes. The day 2 design used 35 bolts and 24 nuts",Fastener,160
+"M3 wide washer, 12 mm",2,,Hold the edges of the circuit board,Fastener,Not in the November list
+"Cable ties 200 mm, pack of 10",2,https://www.electronicscomp.com/200mm-cable-tie-pack-white,Keep the wires tidy,Fastener,Not in the November list
+Clear acrylic sheet,1,,The hexagon plate is cut from it. 4 mm thick in the design,Material,Not in the November list
+"PLA, PETG and TPU filament",,,For the printed parts,Material,Not in the November list
+Super glue and tape,1,,For parts that did not fit well. Tape holds the plane for now,Material,Not in the November list
+D-01 Bottom box,1,,Holds the power supply and the circuit board,Designed part,Made here
+D-02 Hexagon plate,1,,"Cut from acrylic, not printed. Holds the 3 brackets",Designed part,Made here
+D-03 Servo bracket,3,,Printed. Each one holds 2 servos,Designed part,Made here
+D-04 Crank,6,,Printed. Turns with the servo and pushes the rod,Designed part,Made here
+D-05 Round plate,1,,The moving plate,Designed part,Made here
+D-07 Maze tray,1,,Extra. Holds the maze,Designed part,Made here
+F-22 display model with stand,1,,Printed in 3 parts. The stand replaces the old plane mount,Designed part,Made here
+D-09 Joystick box and lid,1,,Holds the joystick,Designed part,Made here
+D-10 Foot,4,,Printed in TPU. Stops the machine sliding,Designed part,Made here
+D-11 Mains cover,1,,Printed in PETG. Goes over the 230 V screws,Designed part,Made here
+D-12 Supply clamp,1,,Printed in PETG. Holds the power supply down,Designed part,Made here
+Only for table tests: 5 V 6 A adapter and DC jack,1,https://www.electronicscomp.com/5v-6a-dc-power-supply-adapter,Not in the final machine,Table tests only,Not in the November list
+Only for table tests: 830 point breadboard and jumper wires,1,https://robu.in/product/mb102-830-points-solderless-prototype-pcb-breadboard-high-quality/,Not in the final machine,Table tests only,Not in the November list

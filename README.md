@@ -6,7 +6,7 @@
 
 ### Problem Statement
 
-How can we develop a low-cost, six-degree-of-freedom platform that maintains stability during movement while supporting multiple engineering applications?
+How can we develop one small, six-degree-of-freedom platform that maintains stability during movement while supporting multiple engineering applications?
 
 ### Project Description (How It Works)
 
@@ -15,6 +15,16 @@ A rotary Stewart platform that uses 6 servo motors to control the platform, driv
 <img src="CAD/Ayan_model.png" width="480" alt="3D model of the platform and its joystick box">
 
 ## Our story
+
+### November 2026: Make a plan
+
+Before we touched any parts, we drew two charts and wrote a priced parts list. The charts show what connects to what, and what happens when you move the stick.
+
+The build proved some of it wrong, so we corrected both charts and the list. The first versions are still here, so you can see what changed.
+
+<img src="Electronics/Old_versions/Team07_HW_first.png" height="300" alt="Our first hardware chart"> <img src="Electronics/Diagrams/Team07_HW.png" height="300" alt="The corrected hardware chart">
+
+Left: the first plan. Right: what we built. **[See what changed and why](Photos_Videos/README.md#november-2026-make-a-plan)**
 
 ### Day 1, 24 December 2026: Make it work on a table
 
@@ -54,7 +64,7 @@ Day 2 was about getting off the breadboard and off the screen.
 
 ## Where we are now
 
-At the end of day 3, 27 December 2026.
+On the morning of 28 December 2026.
 
 | Part | Status |
 |---|---|
@@ -66,7 +76,7 @@ At the end of day 3, 27 December 2026.
 | Jet game | Works with the joystick |
 | A380 simulator | Works on a computer. Next we check the platform with it |
 | Model plane | Printed, held on with tape for now |
-| Bottom box | Drawn again for our board. Not printed yet |
+| Bottom box | Fixed. New pictures to come |
 
 ## Find things
 
@@ -78,7 +88,8 @@ At the end of day 3, 27 December 2026.
 | The wiring and how we soldered it | [Electronics](Electronics) |
 | The live view, the jet game and the A380 | [Simulator](Simulator) |
 | The code | [Code](Code) |
-| How to put it together, the parts list and the maths | [Documentation](Documentation) |
+| The parts list | [BOM.csv](Documentation/BOM.csv) |
+| How to put it together, and the maths | [Documentation](Documentation) |
 
 ## License
 

@@ -38,9 +38,9 @@ Under the round plate, in the exact middle, with the pins pointing down.
 
 ## What the code does
 
-This is the flow of the day 2 code. The day 3 code works the same way, but it starts by itself and does not use the button. It also sends the sensor readings to the laptop.
+This is the flow of the code we use now, `Ayan_Joystick_Live`. It starts by itself, and pressing the stick does nothing.
 
-<img src="Diagrams/Team07_Flow.png" width="520" alt="Flow of the fast joystick code">
+<img src="Diagrams/Team07_Flow.png" width="560" alt="Flow of the live joystick code">
 
 You can edit both diagrams. Open the `.drawio` files in `Diagrams` with [draw.io](https://app.diagrams.net).
 
@@ -113,8 +113,14 @@ The end of day 1. The DC jack fed the breadboard, and the screw block was left o
 
 The current version, at the top of this page. The first solder plan had one thick ground line. Now every ground has its own wire to one shared line.
 
-### The first team diagrams
+### The first charts, November 2026
 
 <img src="Old_versions/Team07_HW_first.png" width="420" alt="First hardware diagram"> <img src="Old_versions/Team07_Flow_first.png" width="380" alt="First flow diagram">
 
-These had a power switch, a reset button and the supply feeding the ESP32. We do not use those now. The files are in `Old_versions`.
+These had a power switch, a reset button and the supply feeding the ESP32. We do not use those now. [What changed and why](../Photos_Videos/README.md#what-we-got-wrong).
+
+### The charts from day 2
+
+<img src="Old_versions/Team07_HW_day2.png" width="420" alt="Hardware chart from day 2"> <img src="Old_versions/Team07_Flow_day2.png" width="260" alt="Flow chart from day 2">
+
+Here the stick button still switched the servos on and off, and the laptop only sent the code. The editable files for all of these are in `Old_versions`.

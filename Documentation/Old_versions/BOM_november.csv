@@ -1,0 +1,39 @@
+﻿#,Name of the Material/Component,Type,What it is for,Quantity,Supplier,Unit price (INR),Total (INR),Reference Link,Price
+1,"ESP32 30 pin dev board. WROOM-32, CP2102 USB, WiFi and Bluetooth, 3.3 V logic",Electrical,"Brain of the platform. Reads the joystick, does the maths, drives 6 servos",1,Probots,499,499,https://probots.co.in/esp32-30-pin-cp2102-development-board.html,Listed
+2,ESP32 30 pin GPIO expansion board. Every pin broken out with 5 V and GND rails,Electrical,Cleaner and safer wiring for 6 servo signals and power,1,Hubtronics,120,120,https://hubtronics.in/esp32-gpio-expansion-board,Listed
+3,"MG996R metal gear servo. 180 degree, 4.8 to 7.2 V, about 10 kg cm torque",Electrical,Rotary actuators. One per leg,6,ElectronicsComp,209,1254,https://www.electronicscomp.com/servo-motor,Listed
+4,Dual axis analog joystick module (KY-023 style) with push button,Electrical,The controller. Sets tilt and movement,1,Probots,49,49,https://probots.co.in/joystick-module-dual-axis-xy-breakout-sensor.html,Listed
+5,"MPU6050 IMU module. 6 axis gyro and accelerometer, I2C, 3.3 V",Electrical,Optional. Measures the real tilt of the top plate,1,Hubtronics,189,189,https://hubtronics.in/gy-521-mpu-6050-gyro-accelerometer-module,Listed
+6,Mean Well LRS-50-5 SMPS. 5 V 10 A 50 W metal power supply with overload protection,Electrical,Powers the servos. Do not power them from USB,1,ElectronicsComp,949,949,https://electronicscomp.com/smps?order=ASC&page=4&sort=rating,Listed
+7,Screw terminal power distribution board with 5 V and GND rails,Electrical,Splits power to 6 servos and the ESP32,1,Robu,120,120,,Estimate
+8,"Rocker power switch, 10 A",Electrical,Main on and off. Matches the power switch step in the flowchart,1,ElectronicsComp,25,25,,Estimate
+9,12 mm momentary push button,Electrical,Optional reset to centre the platform,1,ElectronicsComp,10,10,,Estimate
+10,"3 pin AC power cord, 1.5 m",Electrical,Mains input for the power supply,1,ElectronicsComp,70,70,,Estimate
+11,"Male to female jumper wires, 20 cm, pack of 40",Electrical,Joystick and IMU wiring,2,Robu,43,86,https://robu.in/product/20cm-dupont-wire-color-jumper-cable-2-54mm-1p-1p-male-female-40pcs,Listed
+12,"Electrolytic capacitor, 1000 uF, 10 V",Electrical,Smooths servo current spikes on the 5 V rail,2,ElectronicsComp,10,20,,Estimate
+13,"Silicone wire, 18 AWG, red and black, 2 m each",Electrical,Power from the supply to the board and servos,1,ElectronicsComp,120,120,,Estimate
+14,"Double sided perfboard, 5 cm by 7 cm",Electrical,"Holds joystick, IMU and connectors",1,Robu,40,40,,Estimate
+15,"USB data cable, 1 m. Check your ESP32 board port type",Electrical,Programs the ESP32. Skip if you already have one,1,ElectronicsComp,80,80,,Estimate
+16,"Push rod with M3 ball head joints on both ends. Probots item has a 300 mm rod, so check the length you need",Mechanical,Links each servo arm to the top plate. 12 ball joints in total,6,Probots,349,2094,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,Estimate
+17,"Neodymium disc magnet, 10 mm by 3 mm",Mechanical,"4 on the top plate, 4 on the plane mount, 4 on the maze",12,Robomart,24,288,https://robomart.com/product/10mm-x-3mm-10x3-mm-neodymium-disc-strong-magnet/,Listed
+18,"Adhesive rubber feet, 12 mm",Mechanical,Stops the base sliding,4,Robu,10,40,,Estimate
+19,"Steel ball, 6 mm",Mechanical,Rolls around the maze,5,Robu,10,50,,Estimate
+20,"Base plate. Laser cut 6 mm MDF or acrylic, about 280 mm wide",Designed,Holds the 6 servo brackets and the electronics,1,Makenica,350,350,https://makenica.com,Estimate
+21,"Top platform. 3D printed PLA, about 150 mm round, about 90 g",Designed,The moving plate. 6 joint posts and 4 magnet pockets,1,Printed in house,0,0,,From PLA spool
+22,"Servo bracket. 3D printed PLA, about 25 g each",Designed,Holds each servo on the base,6,Printed in house,0,0,,From PLA spool
+23,"Electronics enclosure with lid. 3D printed PLA, about 120 g",Designed,"Covers the ESP32, power board and wiring",1,Printed in house,0,0,,From PLA spool
+24,"Controller housing. 3D printed PLA, about 60 g",Designed,Holds the joystick in your hand,1,Printed in house,0,0,,From PLA spool
+25,"Plane mount plate. 3D printed PLA, about 60 g, 4 magnet pockets",Designed,The model plane snaps on here,1,Printed in house,0,0,,From PLA spool
+26,"Maze tray. 3D printed PLA, about 150 g, 4 magnet pockets",Designed,The maze snaps on here,1,Printed in house,0,0,,From PLA spool
+27,"Model plane. 3D printed PLA, small and light",Designed,Test model for the plane mount,1,Printed in house,0,0,,From PLA spool
+28,M4 x 16 socket head screw,Fasteners,Servo to bracket. Check your servo hole size first,24,Kamla Hardware Mart,3,72,,Estimate
+29,M4 hex nut,Fasteners,For the M4 screws,24,Kamla Hardware Mart,1,24,,Estimate
+30,M3 x 16 socket head screw,Fasteners,Ball joints to the servo arm and top plate,12,Kamla Hardware Mart,3,36,,Estimate
+31,"M3 hex nut, nylon lock preferred",Fasteners,For the ball joints and brackets,24,Kamla Hardware Mart,1.5,36,,Estimate
+32,M3 x 10 socket head screw,Fasteners,"Brackets to base, enclosure and general use",30,Kamla Hardware Mart,2.5,75,,Estimate
+33,"M3 flat washers, pack of 50",Fasteners,Spreads load under screw heads,1,Kamla Hardware Mart,25,25,,Estimate
+34,"M3 x 20 female to female brass hex standoff, pack of 18",Fasteners,Lifts the ESP32 and power board off the base. Need 8,1,Robu,100,100,https://robu.in/product-category/mechanical-parts-and-tools/nuts-bolts-and-spacers/spacer-and-standoff,Estimate
+35,"Cable ties, pack of 100",Consumables,Keeps wires tidy,1,ElectronicsComp,40,40,,Estimate
+36,Assorted heat shrink tube,Consumables,Covers solder joints,1,ElectronicsComp,60,60,,Estimate
+37,Double sided foam tape,Consumables,Sticks the IMU in place,1,Kamla Hardware Mart,50,50,,Estimate
+,Total,,,,,,6971,,

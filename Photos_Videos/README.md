@@ -1,6 +1,40 @@
 # Our build journey
 
-**Jump to:** [Day 1, 24 December](#day-1-24-december-2026-make-it-work-on-a-table) | [Day 2, 26 December](#day-2-26-december-2026-turn-it-into-a-real-machine) | [Day 3, 27 December](#day-3-27-december-2026-make-it-move) | [What is next](#what-is-next)
+**Jump to:** [November plan](#november-2026-make-a-plan) | [Day 1, 24 December](#day-1-24-december-2026-make-it-work-on-a-table) | [Day 2, 26 December](#day-2-26-december-2026-turn-it-into-a-real-machine) | [Day 3, 27 December](#day-3-27-december-2026-make-it-move) | [What is next](#what-is-next)
+
+# November 2026: Make a plan
+
+**Goal:** know what connects to what, and what to buy, before we start.
+
+We drew two charts and wrote a parts list. The first charts are on the left. The corrected ones are on the right.
+
+### What connects to what
+
+<img src="../Electronics/Old_versions/Team07_HW_first.png" height="380" alt="First hardware chart"> <img src="../Electronics/Diagrams/Team07_HW.png" height="380" alt="Corrected hardware chart">
+
+### What happens when you move the stick
+
+<img src="../Electronics/Old_versions/Team07_Flow_first.png" height="560" alt="First flow chart"> <img src="../Electronics/Diagrams/Team07_Flow.png" height="560" alt="Corrected flow chart">
+
+### What we got wrong
+
+| Our November plan | What we built | Why it changed |
+|---|---|---|
+| The power supply feeds the ESP32, and the ESP32 feeds the servos | The supply feeds only the servos. The laptop powers the ESP32 | Six servos need more power than the ESP32 can pass on |
+| A power switch and a reset button | The wall plug, and a red button on the laptop page | Two fewer parts to wire |
+| A ready made power board | One circuit board that we soldered | The screw block had missing links and loose wires |
+| Six servo brackets on a 280 mm base | Three brackets on a hexagon plate | The base was too big for the printer |
+| The tilt goes back to the ESP32 to correct the platform | The tilt goes to the live view on the laptop | It lets us see the asked tilt next to the real tilt |
+
+### The parts list
+
+The first list had 37 rows and came to ₹6,971. Some of those parts never went into the machine, and we needed others that we had not planned for.
+
+- [The list from November](../Documentation/Old_versions/BOM_november.csv)
+- [The corrected list](../Documentation/BOM.csv)
+- [Every change, and why](../Documentation/Ayan_BOM_changes.csv)
+
+**What we learned:** a plan is a first guess. Update it when the real parts disagree.
 
 # Day 1, 24 December 2026: Make it work on a table
 
