@@ -6,15 +6,19 @@
 
 **Goal:** know what connects to what, and what to buy, before we start.
 
-We drew two charts and wrote a parts list. The first charts are on the left. The corrected ones are on the right.
+We drew two charts and wrote a parts list. Here is each first chart next to its corrected version.
 
 ### What connects to what
 
-<img src="../Electronics/Old_versions/Team07_HW_first.png" height="380" alt="First hardware chart"> <img src="../Electronics/Diagrams/Team07_HW.png" height="380" alt="Corrected hardware chart">
+| First plan | What we built |
+|---|---|
+| <img src="../Electronics/Old_versions/Team07_HW_first.png" alt="First hardware chart"> | <img src="../Electronics/Diagrams/Team07_HW.png" alt="Corrected hardware chart"> |
 
 ### What happens when you move the stick
 
-<img src="../Electronics/Old_versions/Team07_Flow_first.png" height="560" alt="First flow chart"> <img src="../Electronics/Diagrams/Team07_Flow.png" height="560" alt="Corrected flow chart">
+| First plan | What we built |
+|---|---|
+| <img src="../Electronics/Old_versions/Team07_Flow_first.png" alt="First flow chart"> | <img src="../Electronics/Diagrams/Team07_Flow.png" alt="Corrected flow chart"> |
 
 ### What we got wrong
 

@@ -22,9 +22,11 @@ Before we touched any parts, we drew two charts and wrote a priced parts list. T
 
 The build proved some of it wrong, so we corrected both charts and the list. The first versions are still here, so you can see what changed.
 
-<img src="Electronics/Old_versions/Team07_HW_first.png" height="300" alt="Our first hardware chart"> <img src="Electronics/Diagrams/Team07_HW.png" height="300" alt="The corrected hardware chart">
+| First plan | What we built |
+|---|---|
+| <img src="Electronics/Old_versions/Team07_HW_first.png" alt="Our first hardware chart"> | <img src="Electronics/Diagrams/Team07_HW.png" alt="The corrected hardware chart"> |
 
-Left: the first plan. Right: what we built. **[See what changed and why](Photos_Videos/README.md#november-2026-make-a-plan)**
+**[See what changed and why](Photos_Videos/README.md#november-2026-make-a-plan)**
 
 ### Day 1, 24 December 2026: Make it work on a table
 
