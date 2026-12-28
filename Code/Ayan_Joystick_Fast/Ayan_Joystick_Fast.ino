@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Team Vortex
 // Fast joystick control for all 6 servos. Team 07
 // Move the stick to tilt the platform. Press the stick to switch the servos off or on.
 // Needs the ESP32Servo library. Serial Monitor: 115200

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Team Vortex
 // Moves each servo one at a time, S1 to S6, then repeats.
 // No typing or joystick needed. Team 07
 

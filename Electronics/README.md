@@ -1,6 +1,6 @@
 # Wiring
 
-This page matches the machine on 27 December 2026, the end of day 3.
+This page matches version 1.0 of the machine, 28 December 2026.
 
 ## The whole system
 
@@ -124,3 +124,5 @@ These had a power switch, a reset button and the supply feeding the ESP32. We do
 <img src="Old_versions/Team07_HW_day2.png" width="420" alt="Hardware chart from day 2"> <img src="Old_versions/Team07_Flow_day2.png" width="260" alt="Flow chart from day 2">
 
 Here the stick button still switched the servos on and off, and the laptop only sent the code. The editable files for all of these are in `Old_versions`.
+
+License: CERN-OHL-S-2.0.

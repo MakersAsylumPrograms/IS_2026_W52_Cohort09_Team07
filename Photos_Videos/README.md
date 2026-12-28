@@ -1,6 +1,6 @@
 # Our build journey
 
-**Jump to:** [November plan](#november-2026-make-a-plan) | [Day 1, 24 December](#day-1-24-december-2026-make-it-work-on-a-table) | [Day 2, 26 December](#day-2-26-december-2026-turn-it-into-a-real-machine) | [Day 3, 27 December](#day-3-27-december-2026-make-it-move) | [What is next](#what-is-next)
+**Jump to:** [November plan](#november-2026-make-a-plan) | [Day 1, 24 December](#day-1-24-december-2026-make-it-work-on-a-table) | [Day 2, 26 December](#day-2-26-december-2026-turn-it-into-a-real-machine) | [Day 3, 27 December](#day-3-27-december-2026-make-it-move) | [Day 4, 28 December](#day-4-28-december-2026-finish-it) | [What is next](#what-is-next)
 
 # November 2026: Make a plan
 
@@ -247,13 +247,39 @@ The platform moves, follows the joystick, and has a live copy and two simulators
 
 One thing was still open. The platform leaned the opposite way to the stick, so we turned the direction of all six servos round in the code. We still have to check that on the real machine.
 
+# Day 4, 28 December 2026: Finish it
+
+**Goal:** put everything in its box and get it ready to show.
+
+### 1. The finished machine
+
+The power supply and the circuit board are inside the red box. The clear acrylic plate is the lid, so you can see the wiring. The six servos stand on top of it.
+
+<img src="Images/Ayan_24_finished_platform.jpg" height="560" alt="The finished platform with its red box, joystick and model plane"> <img src="Images/Ayan_25_finished_platform_front.jpg" height="560" alt="The finished platform from the front">
+
+### 2. The joystick box
+
+The joystick has its own printed box, so you can hold it in one hand.
+
+<img src="Images/Ayan_26_joystick_box.jpg" height="480" alt="The joystick box from above">
+
+### 3. Checking the files against the real machine
+
+Other people should be able to build this from our files. So we compared the files with these photos, and found things that did not match.
+
+- **The rods.** The design said 150 mm from ball to ball. We used the full 300 mm rods, so ours are about 320 mm. We worked out that the tilt stays the same. The plate only sits higher and slides a bit further.
+- **The ball joints.** Four of the top ones are a different type, held by longer bolts.
+- **The full 3D model.** It still had the old box and the old plane. Now it matches the photos.
+
+<img src="../CAD/Ayan_model.png" height="560" alt="The 3D model as it is now"> <img src="../CAD/Ayan_inside_the_box.png" height="360" alt="Where everything sits inside the red box">
+
+The full list is in [Open source hardware](../Documentation/Open_source_hardware.md#the-machine-we-built).
+
 # What is next
 
 1. Check that the plate leans the right way, with the stick and with the A380.
-2. Measure the circuit board, cut off the empty part and print the bottom box.
-3. Move the power supply and the board into the box. A mentor checks the 230 V side.
-4. Hold the plane on with magnets and not tape.
-5. Try the maze on top.
-6. Compare the asked tilt and the real tilt over a longer run.
+2. A mentor checks the 230 V side and its cord.
+3. Try the maze on top.
+4. Compare the asked tilt and the real tilt over a longer run.
 
 See also how the [CAD](../CAD/README.md#how-the-cad-changed) and the [wiring](../Electronics/README.md#how-the-wiring-changed) changed.

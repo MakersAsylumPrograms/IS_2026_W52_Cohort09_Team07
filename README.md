@@ -2,7 +2,7 @@
 ## 2026 Week 52 Cohort 09 Team 07
 ## Stewart Platform
 
-**[Project wiki](https://github.com/MakersAsylumPrograms/IS_2026_W52_Cohort09_Team07/wiki)** | **[Full build story](Photos_Videos/README.md)** | **[Simulator](Simulator/README.md)** | **[Wiring](Electronics/README.md)** | **[CAD](CAD/README.md)**
+**[Project wiki](https://github.com/MakersAsylumPrograms/IS_2026_W52_Cohort09_Team07/wiki)** | **[Full build story](Photos_Videos/README.md)** | **[Simulator](Simulator/README.md)** | **[Wiring](Electronics/README.md)** | **[CAD](CAD/README.md)** | **[Open source](Documentation/Open_source_hardware.md)**
 
 ### Problem Statement
 
@@ -12,7 +12,9 @@ How can we develop one small, six-degree-of-freedom platform that maintains stab
 
 A rotary Stewart platform that uses 6 servo motors to control the platform, driven from a joystick controller. Different payloads can be attached on top, such as a maze or a model plane.
 
-<img src="CAD/Ayan_model.png" width="480" alt="3D model of the platform and its joystick box">
+<img src="Photos_Videos/Images/Ayan_24_finished_platform.jpg" height="480" alt="Our finished platform with its red box, joystick and model plane"> <img src="CAD/Ayan_model.png" height="480" alt="3D model of the same machine">
+
+Version 1.0, 28 December 2026. This is open source hardware. You can build it, change it and sell it. [How it is open](Documentation/Open_source_hardware.md)
 
 ## Our story
 
@@ -62,6 +64,14 @@ Day 2 was about getting off the breadboard and off the screen.
 
 <img src="Photos_Videos/Images/Ayan_20_live_view_copies_the_platform.jpg" width="410" alt="The platform beside its live copy"> <img src="Simulator/Images/Ayan_game_bridge.jpg" width="410" alt="The jet game, flying under a bridge">
 
+### Day 4, 28 December 2026: Finish it
+
+**Everything has a home now.** The power supply and the circuit board sit inside a red printed box, under the clear plate with the servos. The joystick has its own box.
+
+We also checked our files against the real machine, and corrected the 3D model, the parts list and the notes.
+
+<img src="Photos_Videos/Images/Ayan_25_finished_platform_front.jpg" height="380" alt="The finished platform from the front"> <img src="Photos_Videos/Images/Ayan_26_joystick_box.jpg" height="380" alt="The joystick box from above">
+
 **[Read the full story, with every photo](Photos_Videos/README.md)**
 
 ## Where we are now
@@ -77,8 +87,8 @@ On the morning of 28 December 2026.
 | Live view with the tilt sensor | Works |
 | Jet game | Works with the joystick |
 | A380 simulator | Works on a computer. Next we check the platform with it |
-| Model plane | Printed, held on with tape for now |
-| Bottom box | Fixed. New pictures to come |
+| Model plane | Printed, on top of the platform |
+| Bottom box | Printed, with the power supply and circuit board inside |
 
 ## Find things
 
@@ -92,18 +102,19 @@ On the morning of 28 December 2026.
 | The code | [Code](Code) |
 | The parts list | [BOM.csv](Documentation/BOM.csv) |
 | How to put it together, and the maths | [Documentation](Documentation) |
+| What is open, and what is ours | [Open source hardware](Documentation/Open_source_hardware.md) |
 
 ## License
 
-Licenses
+Everything we made is open, and nothing stops you from selling it. [What each license covers](LICENSE.md).
 
 <a href="LICENSE.md"><img src="Licenses_facts.svg" width="400" alt="Open Source Licenses Facts"/></a>
 
 #### Hardware
-CERN Open Hardware License Version 2 - Strongly Reciprocal ([CERN-OHL-S-2.0](https://spdx.org/licenses/CERN-OHL-S-2.0.html)).
+CERN Open Hardware License Version 2 - Strongly Reciprocal ([CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt)).
 
 #### Software
-MIT open source [license](http://opensource.org/licenses/MIT).
+[MIT license](LICENSES/MIT.txt).
 
 #### Documentation:
 <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.

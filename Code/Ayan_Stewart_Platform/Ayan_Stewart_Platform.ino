@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Team Vortex
 /*
   Rotary Stewart platform, day 1 firmware
   Team 07, Maker's Asylum Innovation School 2026

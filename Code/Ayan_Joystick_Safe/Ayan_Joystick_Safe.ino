@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Team Vortex
 // Safe joystick control for all 6 servos. Team 07
 //
 // It starts by itself. The servos switch on one by one and hold level.

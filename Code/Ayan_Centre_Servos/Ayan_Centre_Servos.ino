@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Team Vortex
 // Puts all 6 servos in the centre and keeps them there. Team 07
 // No joystick, no buttons. It starts as soon as the code is uploaded.
 // Needs the ESP32Servo library. Board: ESP32 Dev Module. Serial Monitor: 115200

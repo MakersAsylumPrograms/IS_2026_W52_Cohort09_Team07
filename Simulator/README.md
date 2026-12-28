@@ -69,7 +69,7 @@ npm install
 npm run build
 ```
 
-This makes `Ayan_Live_View.html` again. The 3D drawing uses [three.js](https://threejs.org), which has an MIT license.
+This makes `Ayan_Live_View.html` again. The 3D drawing uses [three.js](https://threejs.org), which has an [MIT license](../LICENSES/three.js-MIT.txt).
 
 ## What has been tested
 

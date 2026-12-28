@@ -12,17 +12,18 @@ Electrolytic capacitor 1000 uF 10 V,2,https://www.electronicscomp.com/1000uf-10v
 "Silicone wire 18 AWG, 1 m (red and black)",2,https://www.electronicscomp.com/18-to-22-awg,5 V and ground,Electrical,120
 Female to female jumper wires,1,,Joystick and tilt sensor to the circuit board,Electrical,Not in the November list
 "USB data cable, 1 m",1,https://www.electronicscomp.com/search?page=1&search=usb+cable,"Uploads the code, powers the ESP32 and joins it to the live view",Electrical,80
-Ball joint with its own M3 screw,12,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,"2 for each rod. The shop page lists 1 in a pack, so check the count",Mechanical,2094
-"M2 steel rod, cut to fit",6,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,150 mm from ball to ball. The cut end needs an M2 thread,Mechanical,In the ball joint price
+Ball joint with its own M3 screw,12,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,"2 for each rod. We used 8 red ones with their own short screw, and 4 yellow ones with a hole. Check how many come in a pack",Mechanical,2094
+"M2 steel rod, 300 mm",6,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,Used at full length. About 320 mm from ball to ball,Mechanical,In the ball joint price
 Neodymium magnet 10 x 3 mm,12,https://robomart.com/product/10mm-x-3mm-10x3-mm-neodymium-disc-strong-magnet/,"4 in the round plate, 4 for the plane stand and 4 for the maze",Mechanical,288
 Steel ball 6 mm,5,,Rolls in the maze,Mechanical,50
 M4 x 16 bolt and nut set,24,https://probots.co.in/m4x16mm-bolts-and-nuts.html,Servos to brackets,Fastener,96
 "M3 x 10 bolt and nut set, pack of 10",4,https://www.electronicscomp.com/m3-x-10mm-chhd-bolt-and-nut-set-10-pieces-pack,"For the brackets, plates and boxes. The day 2 design used 35 bolts and 24 nuts",Fastener,160
+Longer bolts and nuts for the yellow ball joints,4,,Through the lugs of the round plate. Measure the hole in your ball joint first,Fastener,Not in the November list
 "M3 wide washer, 12 mm",2,,Hold the edges of the circuit board,Fastener,Not in the November list
 "Cable ties 200 mm, pack of 10",2,https://www.electronicscomp.com/200mm-cable-tie-pack-white,Keep the wires tidy,Fastener,Not in the November list
 Clear acrylic sheet,1,,The hexagon plate is cut from it. 4 mm thick in the design,Material,Not in the November list
 "PLA, PETG and TPU filament",,,For the printed parts,Material,Not in the November list
-Super glue and tape,1,,For parts that did not fit well. Tape holds the plane for now,Material,Not in the November list
+Super glue and tape,1,,For parts that did not fit well. Tape also holds the tilt sensor in place,Material,Not in the November list
 D-01 Bottom box,1,,Holds the power supply and the circuit board,Designed part,Made here
 D-02 Hexagon plate,1,,"Cut from acrylic, not printed. Holds the 3 brackets",Designed part,Made here
 D-03 Servo bracket,3,,Printed. Each one holds 2 servos,Designed part,Made here

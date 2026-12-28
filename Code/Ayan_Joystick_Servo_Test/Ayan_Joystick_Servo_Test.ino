@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Team Vortex
 // Joystick and servo test, Team 07
 // Move the stick left and right to turn one servo.
 // Press the stick to go to the next servo: S1, S2 ... S6, then S1 again.

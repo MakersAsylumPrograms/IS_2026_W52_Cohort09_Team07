@@ -12,7 +12,17 @@ The pins and wiring are in `Electronics/README.md`.
 
 All sizes are in mm. X points right, Y points to the back, Z points up. The origin is at the centre of the platform, at the height of the servo shafts. Front is minus Y.
 
-These come from the current CAD model, version 5 from day 2. Heights are measured from the servo shafts.
+These are the numbers the code uses. They come from version 5 of the CAD, from day 2. Heights are measured from the servo shafts.
+
+**The machine we built has longer rods,** about 320 mm from ball to ball. Then the platform joints sit about 317.7 mm above the shafts at home. The code still uses 150 mm. We solved the real position of the plate for both lengths:
+
+| The code asks for | Tilt with 150 mm rods | Tilt with 320 mm rods | Slide with 320 mm rods |
+|---|---|---|---|
+| Roll 14 | 14.0 | 14.1 | 1.9 mm |
+| Pitch 15 | 15.0 | 15.0 | 11.0 mm |
+| Roll 8 | 8.0 | 8.0 | 0.6 mm |
+
+So the tilt stays the same and only the slide grows. To place the plate exactly, set `ROD` to 320 and `HOME_RISE` to 317.7 in the code, after you measure your own rods.
 
 | Constant | Value |
 |---|---|
@@ -142,17 +152,16 @@ Sizes are in mm.
 
 | Part | Print | Size (x, y, z) | Job |
 |---|---|---|---|
-| D-01 Bottom box | 1 | 221.7 x 192 x 50 | Holds the power supply and circuit board. PETG. Must grow to fit our bigger board |
+| D-01 Bottom box | 1 | 221.7 x 192 x 50 | Holds the power supply and circuit board. PETG |
 | D-02 Hexagon plate | 1 | 221.7 x 192 x 4 | Carries the servos. Ours is cut from acrylic |
 | D-03 Servo bracket | 3 | 124 x 31.5 x 49 | Each holds two servos |
 | D-04 Crank, version 2 | 6 | 43 x 21 x 11.5 | 25 mm from shaft to ball |
 | D-04 Crank, version 3 | 6 | 43 x 21 x 11 | Backup for the short ball screw |
 | D-05 Round plate | 1 | 150 x 150 x 18.5 | The moving plate |
-| D-06 Plane mount | 1 | 131.3 x 112 x 45 | Holds the plane |
+| Plane stand | 1 | 131.3 x 112 x 45 | Holds the plane, with 4 magnets |
 | D-07 Maze tray | 1 | 131.3 x 116 x 15.2 | Holds the maze and ball |
-| D-08a Plane body | 1 | 148 x 62 x 41 | Model plane |
-| D-08b Plane wing | 1 | 172 x 36.3 x 6.8 | Model plane |
-| D-08c Propeller | 1 | 48 x 15.6 x 6.5 | Model plane |
+| Display plane, lower part | 1 | 35.4 x 162.4 x 11 | F-22 display model |
+| Display plane, upper part | 1 | 123.2 x 171.4 x 30.5 | F-22 display model |
 | D-09a Joystick box | 1 | 88 x 60 x 26 | Holds the joystick |
 | D-09b Joystick box lid | 1 | 88 x 60 x 5 | Closes the joystick box |
 | D-10 Foot | 4 | 26 x 26 x 8.8 | Stops sliding. TPU |

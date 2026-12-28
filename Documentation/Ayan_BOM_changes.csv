@@ -15,7 +15,7 @@ Sealed 5 V 6 A adapter,Add,1,https://www.electronicscomp.com/5v-6a-dc-power-supp
 "Capacitor 1000 uF 10 V, pack of 2",Fewer,1,https://www.electronicscomp.com/1000uf-10v-electrolytic-capacitor,2 capacitors are enough
 Female to female jumper wires,Add,1,,Joystick and tilt sensor in the final build
 "M3 x 10 bolt and nut set, pack of 10",4 packs,4,https://www.electronicscomp.com/m3-x-10mm-chhd-bolt-and-nut-set-10-pieces-pack,The day 2 design used 35 bolts and 24 nuts
-M3 ball link rod,Check the count,12 ball joints,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,6 rods need 2 ball joints each. The shop page lists only 1 in a pack. Cut the rods to 150 mm between balls
+M3 ball link rod,Check the count,12 ball joints,https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html,6 rods need 2 ball joints each. The shop page lists only 1 in a pack. We used the rods at their full 300 mm
 Printed parts D-01 to D-12,New list,,,"See Ayan_design_notes.md, section 9"
 Double sided perfboard 5 x 7 cm,Changed,1,,Day 2: we used a 9 x 15 cm board
 Clear acrylic sheet,Add,1,,Day 2: the hexagon plate is cut from it
@@ -25,3 +25,4 @@ Cable gland,Add,1,,Holds the power cord where it enters the box
 Joystick SW wire,Not used,0,,Day 3: pressing the stick paused the game and stopped the servos
 D-06 Plane mount and D-08 Model plane,Changed,1,,"Day 3: one F-22 display model, with its own magnet stand"
 Super glue and tape,Add,1,,Some printed parts did not fit well
+Yellow ball joints with longer bolts,Add,4,,Day 4: they hold the top of 4 rods

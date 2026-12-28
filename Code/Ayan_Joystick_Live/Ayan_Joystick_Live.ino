@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Team Vortex
 // Joystick control for all 6 servos, plus the live view on the laptop. Team 07
 //
 // It starts by itself. The servos switch on one by one and hold level.

@@ -2,7 +2,7 @@
 
 By Ayan.
 
-<img src="Ayan_model.png" width="480" alt="The full model">
+<img src="Ayan_model.png" height="560" alt="The full model"> <img src="Ayan_inside_the_box.png" height="360" alt="Inside the bottom box">
 
 ## Which file do I need?
 
@@ -26,9 +26,10 @@ The number after x in a file name is how many you need. PLA, PETG or TPU at the 
 | Hexagon plate | Cut from acrylic, so it does not need printing |
 | Round plate | Printed. We drilled the holes in its lugs by hand |
 | Model plane | Printed, and on the platform |
+| Bottom box | Printed in red |
 | Joystick box and lid | Printed |
-| Bottom box and supply clamp | To print |
-| Feet and labels | To print |
+
+The supply clamp, mains cover, feet and labels are in the files too.
 
 The plane and the maze are extra. The platform works without them.
 
@@ -44,7 +45,7 @@ New on day 3. A display model of an F-22, with a stand that holds four magnets. 
 
 Also from day 3. The outside is the same size, but the inside now fits our circuit board after the empty part is cut off.
 
-**Measure before you print.** We took these sizes from photos. The board should be 90 mm wide and 72 mm long after the cut. This box has not been printed yet.
+**Measure before you print.** We took these sizes from photos. The board should be 90 mm wide and 72 mm long after the cut. Ours is printed and in use.
 
 ## How the crank changed
 
@@ -60,10 +61,11 @@ The full model shows version 2 with its raised part cut flat, because those are 
 
 ## Before you use these files
 
-- `Ayan_Full_assembly.step` and the picture at the top are from day 2. They still show the old box and the old plane. The separate files and the FreeCAD file have the new box.
+- `Ayan_Full_assembly.step` shows the machine as we built it, with the long rods. The bought parts in it are simple shapes that we drew.
+- The FreeCAD file has our printed parts. The plane and the maze are STEP files.
 - The maze file is from version 4. Its magnets still go in during a print pause at 6.6 mm.
 - A mentor must wire and check the 230 V side. The mains cover is meant to keep fingers away from those screws.
-- Ask a mentor to check a part before you rely on it. The design has been checked on a computer. The box has not been built yet.
+- Ask a mentor to check a part before you rely on it.
 
 ## How the CAD changed
 
@@ -95,9 +97,7 @@ The plane got a cabin, windows and curved wings. The power supply still had its 
 
 ### Version 5: one box, made for the real parts
 
-<img src="Ayan_model.png" width="480" alt="Version 5">
-
-The current version.
+<img src="Old_versions/Ayan_v5_model.png" width="480" alt="Version 5">
 
 - The power supply and the circuit board now share one hexagon box, so there is no second box.
 - The hexagon plate is flat, so it can be cut from acrylic.
@@ -106,3 +106,15 @@ The current version.
 - The labels are a separate print.
 - The ball joints use their own short screws.
 - The model is parametric. Change a size in FreeCAD and the parts follow.
+
+### Version 1.0: the finished machine
+
+<img src="Ayan_model.png" height="480" alt="Version 1.0">
+
+The current version, from 28 December 2026.
+
+- The bottom box fits our real circuit board.
+- The rods are the full 300 mm.
+- The plane is a display model of an F-22 on a magnet stand.
+
+License: CERN-OHL-S-2.0.
